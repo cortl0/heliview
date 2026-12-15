@@ -1,0 +1,72 @@
+name: Validate Heliview Graph Rules
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Check non-data file modifications
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: |
+          python3 -c '
+          import os, subprocess
+
+          base = os.environ.get("BASE_REF")
+          diff_cmd = ["git", "diff", "--name-only", f"origin/{base}...HEAD"] if base else ["git", "diff", "--name-only", "HEAD~1", "HEAD"]
+          res = subprocess.run(diff_cmd, capture_output=True, text=True)
+
+          if res.returncode == 0:
+              for path in res.stdout.strip().splitlines():
+                  if not path:
+                      continue
+                  is_graph_data = path.endswith(".md") and path != "CONTRIBUTING.md"
+                  if not is_graph_data:
+                      print(f"::warning file={path}::⚠️ Non-data file modified: {path}. Requires infrastructure review.")
+          '
+
+      - name: Check Heliview graph rules
+        run: |
+          python3 -c '
+          import glob, re, sys
+
+          uri_pattern = re.compile(r"[a-zA-Z][a-zA-Z0-9+.-]*:" + r"//")
+          errors = []
+
+          for path in glob.glob("**/*.md", recursive=True):
+              if path == "CONTRIBUTING.md":
+                  continue
+              with open(path, "r", encoding="utf-8") as f:
+                  content = f.read().replace("\r\n", "\n")
+
+              if uri_pattern.search(content):
+                  errors.append(f"❌ External URI scheme found in {path} (violates Section 5)")
+
+              if path != "README.md" and "↑ [" not in content:
+                  errors.append(f"❌ Missing parent link (↑) in {path} (violates Section 3)")
+
+              if "\n\n\n" in content:
+                  errors.append(f"❌ Multiple blank lines found in {path} (use strictly double Enter)")
+
+              lines = content.split("\n")
+              for idx, line in enumerate(lines, start=1):
+                  if re.search(r"\S  +", line):
+                      errors.append(f"❌ Double space found in {path}:{idx} (violates Section 7)")
+                  if idx < len(lines) and line.strip() and lines[idx].strip():
+                      errors.append(f"❌ Single Enter line break in {path}:{idx} (use double Enter)")
+
+          if errors:
+              print("\n".join(errors))
+              sys.exit(1)
+          print("✅ All Heliview graph rules passed!")
+          '

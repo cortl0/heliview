@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Heliview (hv) — Top-Down Knowledge Map</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --accent: #0f172a;
+      --link: #2563eb;
+      --anchor-bg: #f0fdf4;
+      --anchor-border: #bbf7d0;
+      --anchor-text: #166534;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      color: var(--text);
+      background: var(--bg);
+      max-width: 840px;
+      margin: 0 auto;
+      padding: 68px 24px 80px;
+      transition: max-width 0.2s ease;
+    }
+    body.split-mode {
+      max-width: 1360px;
+    }
+    .hv-toolbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(6px);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      z-index: 100;
+      font-size: 13px;
+    }
+    .hv-brand {
+      font-weight: 700;
+      color: var(--accent);
+      text-decoration: none;
+      letter-spacing: -0.01em;
+    }
+    .hv-controls {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .hv-nav-link {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 12px;
+      padding: 4px 8px;
+      border-radius: 5px;
+    }
+    .hv-nav-link:hover {
+      background: #f1f5f9;
+      color: var(--accent);
+      text-decoration: none;
+    }
+    select, button {
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 4px 8px;
+      font-size: 12px;
+      background: #f8fafc;
+      color: var(--text);
+      cursor: pointer;
+    }
+    button:hover {
+      background: #e2e8f0;
+    }
+    .hv-check-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      cursor: pointer;
+      user-select: none;
+    }
+    .hidden {
+      display: none !important;
+    }
+    .hv-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+    }
+    body.split-mode .hv-grid {
+      grid-template-columns: 1fr 1fr;
+    }
+    body.split-mode.swapped .hv-col-orig {
+      order: 2;
+    }
+    body.split-mode.swapped .hv-col-trans {
+      order: 1;
+    }
+    .hv-col {
+      min-width: 0;
+    }
+    body.split-mode .hv-col {
+      background: #fcfcfd;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 20px 24px;
+    }
+    .hv-col-badge {
+      display: none;
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      margin-bottom: 12px;
+      padding-bottom: 6px;
+      border-bottom: 1px dashed var(--border);
+    }
+    body.split-mode .hv-col-badge {
+      display: block;
+    }
+    @media (max-width: 768px) {
+      body.split-mode .hv-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    h1 {
+      font-size: 1.9rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.4rem;
+      margin-top: 0;
+    }
+    h2 {
+      font-size: 1.3rem;
+      margin-top: 1.8rem;
+      color: var(--accent);
+    }
+    p, li {
+      font-size: 1rem;
+    }
+    ul {
+      padding-left: 1.4rem;
+    }
+    li {
+      margin-bottom: 0.6rem;
+    }
+    code {
+      background: #f1f5f9;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.9em;
+    }
+    a {
+      color: var(--link);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    a.hv-search-anchor {
+      display: inline-block;
+      background: var(--anchor-bg);
+      border: 1px solid var(--anchor-border);
+      color: var(--anchor-text);
+      padding: 1px 8px;
+      border-radius: 5px;
+      font-weight: 500;
+      text-decoration: none;
+    }
+    a.hv-search-anchor:hover {
+      background: #dcfce7;
+      text-decoration: none;
+    }
+    .hv-status {
+      color: var(--muted);
+      font-size: 12px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="hv-toolbar">
+    <a href="#README.md" class="hv-brand">Heliview (hv)</a>
+    <div class="hv-controls">
+      <span id="hv-status" class="hv-status"></span>
+
+      <a href="#CONTRIBUTING.md" class="hv-nav-link">Contributing</a>
+
+      <label class="hv-check-label hidden" id="hv-orig-wrap" title="Show original English side-by-side">
+        <input type="checkbox" id="hv-show-orig">
+        <span>Show original</span>
+      </label>
+
+      <button id="hv-swap-btn" class="hidden" title="Swap left and right columns">⇄ Swap</button>
+
+      <label for="hv-engine">Search:</label>
+      <select id="hv-engine">
+        <option value="google">Google</option>
+        <option value="yandex">Yandex</option>
+        <option value="ddg">DuckDuckGo</option>
+        <option value="perplexity">Perplexity</option>
+      </select>
+
+      <label for="hv-lang">Lang:</label>
+      <select id="hv-lang">
+        <option value="en">English (Original)</option>
+        <option value="ru">Русский</option>
+        <option value="es">Español</option>
+        <option value="de">Deutsch</option>
+        <option value="zh-CN">中文</option>
+      </select>
+    </div>
+  </div>
+
+  <main id="app">Loading...</main>
+
+  <footer style="margin-top: 64px; padding-top: 16px; border-top: 1px solid var(--border); font-size: 12px; color: var(--muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px;">
+    <span>Heliview (hv) — Pure Topology Knowledge Map</span>
+    <span>Copyright © 2026 Ilya Shishkin — <a href="https://github.com/cortl0/heliview" target="_blank" rel="noopener noreferrer">Heliview (GitHub)</a></span>
+    <span>Data: <a href="#LICENSE-DATA">CC BY 4.0</a> · Code: <a href="#LICENSE-CODE">MIT</a></span>
+  </footer>
+
+  <script>
+    const app = document.getElementById('app');
+    const engineSelect = document.getElementById('hv-engine');
+    const langSelect = document.getElementById('hv-lang');
+    const showOrigCheck = document.getElementById('hv-show-orig');
+    const origWrap = document.getElementById('hv-orig-wrap');
+    const swapBtn = document.getElementById('hv-swap-btn');
+    const statusEl = document.getElementById('hv-status');
+
+    const ENGINES = {
+      google: ['https://', 'www.google', '.com/search?q='].join(''),
+      yandex: ['https://', 'ya', '.ru/search/?text='].join(''),
+      ddg: ['https://', 'duckduckgo', '.com/?q='].join(''),
+      perplexity: ['https://', 'www.perplexity', '.ai/search?q='].join('')
+    };
+
+    if (localStorage.getItem('hv_engine')) engineSelect.value = localStorage.getItem('hv_engine');
+    if (localStorage.getItem('hv_lang')) langSelect.value = localStorage.getItem('hv_lang');
+    if (localStorage.getItem('hv_show_orig') === 'true') showOrigCheck.checked = true;
+    let isSwapped = localStorage.getItem('hv_swapped') === 'true';
+
+    function updateLayoutClasses() {
+      const isTranslated = langSelect.value !== 'en';
+      origWrap.classList.toggle('hidden', !isTranslated);
+
+      const isSplit = isTranslated && showOrigCheck.checked;
+      document.body.classList.toggle('split-mode', isSplit);
+      document.body.classList.toggle('swapped', isSplit && isSwapped);
+      swapBtn.classList.toggle('hidden', !isSplit);
+    }
+
+    engineSelect.addEventListener('change', () => localStorage.setItem('hv_engine', engineSelect.value));
+
+    langSelect.addEventListener('change', () => {
+      localStorage.setItem('hv_lang', langSelect.value);
+      updateLayoutClasses();
+      loadCurrentNode();
+    });
+
+    showOrigCheck.addEventListener('change', () => {
+      localStorage.setItem('hv_show_orig', showOrigCheck.checked);
+      updateLayoutClasses();
+      loadCurrentNode();
+    });
+
+    swapBtn.addEventListener('click', () => {
+      isSwapped = !isSwapped;
+      localStorage.setItem('hv_swapped', isSwapped);
+      updateLayoutClasses();
+    });
+
+    function resolvePath(base, rel) {
+      if (rel.startsWith('/')) return rel.slice(1);
+      const stack = base.split('/');
+      stack.pop();
+      for (const part of rel.split('/')) {
+        if (part === '.' || part === '') continue;
+        if (part === '..') stack.pop();
+        else stack.push(part);
+      }
+      return stack.join('/');
+    }
+
+    function renderMarkdown(md, currentPath) {
+      const escapeHtml = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+      const formatInline = (text) => {
+        let out = escapeHtml(text);
+        out = out.replace(/`([^`]+)`/g, '<code>$1</code>');
+        out = out.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+        out = out.replace(/\*([^*]+)\*/g, '<em>$1</em>');
+        out = out.replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_, label, href) => {
+          if (href.startsWith('?search=')) {
+            return `<a href="${href}" class="hv-search-anchor">🔍 ${label}</a>`;
+          }
+          const target = resolvePath(currentPath, href);
+          return `<a href="#${target}">${label}</a>`;
+        });
+        return out;
+      };
+
+      const blocks = md.trim().split(/\n\s*\n/);
+      return blocks.map(block => {
+        const lines = block.split('\n').map(l => l.trim()).filter(Boolean);
+        if (!lines.length) return '';
+        if (lines[0].startsWith('# ')) return `<h1>${formatInline(lines[0].slice(2))}</h1>`;
+        if (lines[0].startsWith('## ')) return `<h2>${formatInline(lines[0].slice(3))}</h2>`;
+        if (lines[0].startsWith('### ')) return `<h3>${formatInline(lines[0].slice(4))}</h3>`;
+        if (lines.every(l => l.startsWith('* ') || l.startsWith('- '))) {
+          const items = lines.map(l => `<li>${formatInline(l.slice(2))}</li>`).join('');
+          return `<ul>${items}</ul>`;
+        }
+        return `<p>${lines.map(formatInline).join(' ')}</p>`;
+      }).join('\n');
+    }
+
+    async function translateContainer(containerEl, targetLang) {
+      if (targetLang === 'en') return;
+      statusEl.textContent = 'Translating...';
+
+      // Берем целые смысловые блоки (заголовки, абзацы, пункты списков, блоки лицензий)
+      const blocks = Array.from(containerEl.querySelectorAll('h1, h2, h3, p, li, div[style]'))
+        .filter(el => el.children.length === 0 || el.tagName !== 'DIV');
+
+      const host = ['translate', 'googleapis', 'com'].join('.');
+      const endpoint = '/translate_a/single?client=gtx&sl=en&tl=';
+      const sep = '\n|||\n';
+
+      // Защищаем теги <code>, <strong>, <em>, <a> нумерованными маркерами [[0]], [[1]]...
+      const prepared = [];
+      for (const el of blocks) {
+        const origHtml = el.innerHTML.trim();
+        if (!origHtml) continue;
+
+        const cacheKey = 'hv_html_' + targetLang + '_' + origHtml;
+        const cached = sessionStorage.getItem(cacheKey);
+        if (cached) {
+          el.innerHTML = cached;
+          continue;
+        }
+
+        const tags = [];
+        const masked = origHtml.replace(/<(code|strong|em|a)\b[^>]*>[\s\S]*?<\/\1>/gi, (match) => {
+          const id = tags.length;
+          // Внутри <code> текст не переводим, а внутри <strong>/<a> переводим позже или оставляем
+          tags.push(match);
+          return ` [[${id}]] `;
+        });
+
+        prepared.push({ el, origHtml, masked, tags, cacheKey });
+      }
+
+      // Собираем в пакеты до 1800 символов
+      let batch = [];
+      let batchLen = 0;
+      const batches = [];
+      for (const item of prepared) {
+        if (batchLen + item.masked.length > 1800 && batch.length > 0) {
+          batches.push(batch);
+          batch = [];
+          batchLen = 0;
+        }
+        batch.push(item);
+        batchLen += item.masked.length + sep.length;
+      }
+      if (batch.length > 0) batches.push(batch);
+
+      for (const group of batches) {
+        const joined = group.map(item => item.masked).join(sep);
+        try {
+          const url = 'https://' + host + endpoint + targetLang + '&dt=t&q=' + encodeURIComponent(joined);
+          const res = await fetch(url);
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          const data = await res.json();
+          if (data && data[0]) {
+            const fullTranslated = data[0].map(part => part[0]).join('');
+            const parts = fullTranslated.split(/\s*\|\|\|\s*/);
+
+            for (let i = 0; i < group.length; i++) {
+              const item = group[i];
+              if (!parts[i]) continue;
+              let resultHtml = parts[i];
+
+              // Возвращаем теги на место с сохранением пробелов вокруг
+              for (let t = 0; t < item.tags.length; t++) {
+                let tagHtml = item.tags[t];
+                // Если это <strong> или <a> (не <code> и не поисковый якорь), переводим его текст отдельно
+                const tagMatch = tagHtml.match(/^<(strong|em|a\b[^>]*)>([\s\S]*?)<\/\1>$/i);
+                if (tagMatch && !tagHtml.includes('hv-search-anchor')) {
+                  const innerText = tagMatch[2];
+                  const subUrl = 'https://' + host + endpoint + targetLang + '&dt=t&q=' + encodeURIComponent(innerText);
+                  const subRes = await fetch(subUrl);
+                  if (subRes.ok) {
+                    const subData = await subRes.json();
+                    if (subData && subData[0]) {
+                      const trInner = subData[0].map(p => p[0]).join('');
+                      const closeTag = tagMatch[1].split(' ')[0];
+                      tagHtml = `<${tagMatch[1]}>${trInner}</${closeTag}>`;
+                    }
+                  }
+                }
+                resultHtml = resultHtml.replace(new RegExp(`\\s*\\[\\[${t}\\]\\]\\s*`), ' ' + tagHtml + ' ');
+              }
+
+              // Чистим двойные пробелы и пробелы перед знаками препинания
+              resultHtml = resultHtml.replace(/\s+([.,:;!?])/g, '$1').replace(/\s{2,}/g, ' ').trim();
+              item.el.innerHTML = resultHtml;
+              try { sessionStorage.setItem(item.cacheKey, resultHtml); } catch (err) {}
+            }
+          }
+        } catch (e) {
+          statusEl.textContent = 'Translation limit reached, try again shortly';
+          return;
+        }
+      }
+      statusEl.textContent = '';
+    }
+
+    async function renderContent(htmlContent) {
+      const targetLang = langSelect.value;
+      const isSplit = targetLang !== 'en' && showOrigCheck.checked;
+
+      if (isSplit) {
+        app.innerHTML = [
+          '<div class="hv-grid">',
+            '<section class="hv-col hv-col-orig">',
+              '<div class="hv-col-badge">Original (English)</div>',
+              '<div class="hv-body">' + htmlContent + '</div>',
+            '</section>',
+            '<section class="hv-col hv-col-trans">',
+              '<div class="hv-col-badge">Translation (' + targetLang.toUpperCase() + ')</div>',
+              '<div class="hv-body">' + htmlContent + '</div>',
+            '</section>',
+          '</div>'
+        ].join('');
+        const transBody = app.querySelector('.hv-col-trans .hv-body');
+        await translateContainer(transBody, targetLang);
+      } else {
+        app.innerHTML = '<div class="hv-col">' + htmlContent + '</div>';
+        if (targetLang !== 'en') {
+          await translateContainer(app, targetLang);
+        }
+      }
+    }
+
+    async function loadCurrentNode() {
+      const path = location.hash ? location.hash.slice(1) : 'README.md';
+      statusEl.textContent = '';
+      updateLayoutClasses();
+
+      try {
+        if (window.location.protocol === 'file:') {
+          throw new Error('FILE_PROTOCOL');
+        }
+        const res = await fetch(path);
+        if (!res.ok) throw new Error('404');
+        const md = await res.text();
+        const isMarkdown = path.toLowerCase().endsWith('.md');
+        let html = '';
+        if (isMarkdown) {
+          html = renderMarkdown(md, path);
+        } else {
+          const safeText = md.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+          const paragraphs = safeText.split(/\n\s*\n/).map(p =>
+            '<div style="white-space: pre-wrap; margin-bottom: 1rem; font-size: 0.92rem; line-height: 1.55;">' + p + '</div>'
+          ).join('');
+          html = '<p><a href="#README.md">↑ Return to Heliview (Root)</a></p>' + paragraphs;
+        }
+        await renderContent(html);
+        window.scrollTo(0, 0);
+      } catch (err) {
+        let errorHtml = '';
+        if (err.message === 'FILE_PROTOCOL') {
+          errorHtml = [
+            '<h1>Local Preview Required</h1>',
+            '<p>Opening <code>index.html</code> directly from a file manager (<code>file://</code>) blocks loading Markdown nodes due to browser security restrictions (CORS).</p>',
+            '<p>To preview the graph locally, serve the repository root over HTTP:</p>',
+            '<ul>',
+              '<li>Open a terminal in the <code>heliview</code> root directory.</li>',
+              '<li>Run <code>python3 -m http.server 8000</code> (or use any local HTTP server).</li>',
+              '<li>Open <code>localhost:8000</code> in your browser.</li>',
+            '</ul>'
+          ].join('');
+        } else {
+          errorHtml = [
+            '<h1>🔴 Unresolved Node: <code>' + path + '</code></h1>',
+            '<p>This branch or leaf has not been created yet.</p>',
+            '<p><a href="#README.md">↑ Return to Heliview (Root)</a></p>'
+          ].join('');
+        }
+        await renderContent(errorHtml);
+      }
+    }
+
+    document.addEventListener('click', (e) => {
+      const link = e.target.closest('a.hv-search-anchor');
+      if (!link) return;
+      e.preventDefault();
+      const query = link.getAttribute('href').split('?search=')[1];
+      const base = ENGINES[engineSelect.value] || ENGINES.google;
+      window.open(base + query, '_blank', 'noopener,noreferrer');
+    });
+
+    window.addEventListener('hashchange', loadCurrentNode);
+    loadCurrentNode();
+  </script>
+</body>
+</html>
