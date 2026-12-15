@@ -1,6 +1,6 @@
-# Heliview (hv)
+# Heliview
 
-Heliview (`hv`) is an open, top-down navigational map of human knowledge and applied skills—a single point of entry from which any domain or tool can be reached through a balanced hierarchy.
+Heliview (`Helicopter view`) (`hv`) is an open, top-down navigational map of human knowledge and applied skills—a single point of entry from which any domain or tool can be reached through a balanced hierarchy.
 
 ## Branches
 

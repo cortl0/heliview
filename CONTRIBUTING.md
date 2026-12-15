@@ -1,4 +1,4 @@
-# Contributing to Heliview (hv)
+# Contributing to Heliview
 
 Thank you for helping map human knowledge. Before submitting a Pull Request, please ensure your changes strictly follow the [Heliview Manifesto](meta/README.md).
 
