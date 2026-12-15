@@ -489,7 +489,11 @@
     }
 
     async function loadCurrentNode() {
-      const path = location.hash ? location.hash.slice(1) : 'README.md';
+      let path = location.hash ? location.hash.slice(1) : 'data/README.md';
+      if (path === 'README.md') {
+        location.replace('#data/README.md');
+        return;
+      }
       statusEl.textContent = '';
       updateLayoutClasses();
 
