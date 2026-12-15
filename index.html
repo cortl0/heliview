@@ -231,7 +231,7 @@
 <body>
 
   <div class="hv-toolbar">
-    <a href="#README.md" class="hv-brand">Heliview</a>
+    <a href="#data/README.md" class="hv-brand">Heliview</a>
     <div class="hv-controls">
       <span id="hv-status" class="hv-status"></span>
 
@@ -513,7 +513,7 @@
           const paragraphs = safeText.split(/\n\s*\n/).map(p =>
             '<div style="white-space: pre-wrap; margin-bottom: 1rem; font-size: 0.92rem; line-height: 1.55;">' + p + '</div>'
           ).join('');
-          html = '<p><a href="#README.md">↑ Return to Heliview (Root)</a></p>' + paragraphs;
+          html = '<p><a href="#data/README.md">↑ Return to Heliview (Root)</a></p>' + paragraphs;
         }
         await renderContent(html);
         window.scrollTo(0, 0);
@@ -534,7 +534,7 @@
           errorHtml = [
             '<h1>🔴 Unresolved Node: <code>' + path + '</code></h1>',
             '<p>This branch or leaf has not been created yet.</p>',
-            '<p><a href="#README.md">↑ Return to Heliview (Root)</a></p>'
+            '<p><a href="#data/README.md">↑ Return to Heliview (Root)</a></p>'
           ].join('');
         }
         await renderContent(errorHtml);

@@ -1,6 +1,6 @@
 # Contributing to Heliview
 
-Thank you for helping map human knowledge. Before submitting a Pull Request, please ensure your changes strictly follow the [Heliview Manifesto](meta/README.md).
+Thank you for helping map human knowledge. Before submitting a Pull Request, please ensure your changes strictly follow the [Heliview Manifesto](data/meta/README.md).
 
 ## Checklist for New Nodes
 

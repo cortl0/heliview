@@ -38,7 +38,7 @@ jobs:
               for path in res.stdout.strip().splitlines():
                   if not path:
                       continue
-                  is_graph_data = path.endswith(".md") and path != "CONTRIBUTING.md"
+                  is_graph_data = path.startswith("data/") and path.endswith(".md")
                   if not is_graph_data:
                       print(f"::warning file={path}::⚠️ Non-data file modified: {path}. Requires infrastructure review.")
           '
@@ -51,16 +51,14 @@ jobs:
           uri_pattern = re.compile(r"[a-zA-Z][a-zA-Z0-9+.-]*:" + r"//")
           errors = []
 
-          for path in glob.glob("**/*.md", recursive=True):
-              if path == "CONTRIBUTING.md":
-                  continue
+          for path in glob.glob("data/**/*.md", recursive=True):
               with open(path, "r", encoding="utf-8") as f:
                   content = f.read().replace("\r\n", "\n")
 
               if uri_pattern.search(content):
                   errors.append(f"❌ External URI scheme found in {path} (violates Section 5)")
 
-              if path != "README.md" and "↑ [" not in content:
+              if path != "data/README.md" and "↑ [" not in content:
                   errors.append(f"❌ Missing parent link (↑) in {path} (violates Section 3)")
 
               if "\n\n\n" in content:

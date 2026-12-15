@@ -10,6 +10,6 @@ Heliview (`Helicopter view`) (`hv`) is an open, top-down navigational map of hum
 
 * 🔴 [Natural Sciences](natural-sciences/README.md) — Physics, chemistry, biology, and earth sciences.
 
-* 🔴 [Engineering and Technology](engineering-and-technology/README.md) — Applied sciences, computing, mechanics, and manufacturing.
+* [Engineering and Technology](engineering-and-technology/README.md) — Applied sciences, computing, mechanics, and manufacturing.
 
-* 🔴 [Social Sciences and Humanities](social-sciences-and-humanities/README.md) — Economics, law, history, linguistics, and psychology.
+* [Social Sciences and Humanities](social-sciences-and-humanities/README.md) — Economics, law, history, linguistics, and psychology.
