@@ -1,15 +1,29 @@
 # Heliview
 
-Heliview (`Helicopter view`) (`hv`) is an open, top-down navigational map of human knowledge and applied skills—a single point of entry from which any domain or tool can be reached through a balanced hierarchy.
+↑ [Heliview](README.md)
 
-## Branches
+## Nodes
 
-* [Meta](meta/README.md) — The core idea, architecture, topology rules, and boundary laws of Heliview.
+* [Meta](meta/README.md) - The core idea, architecture, topology rules, and boundary laws of Heliview.
 
-* 🔴 [Formal Sciences](formal-sciences/README.md) — Mathematics, logic, systems theory, and theoretical computer science.
+* 🔴 [Formal Sciences](formal-sciences/README.md) - Mathematics, logic, systems theory, and theoretical computer science.
 
-* 🔴 [Natural Sciences](natural-sciences/README.md) — Physics, chemistry, biology, and earth sciences.
+* 🔴 [Natural Sciences](natural-sciences/README.md) - Physics, chemistry, biology, and earth sciences.
 
-* [Engineering and Technology](engineering-and-technology/README.md) — Applied sciences, computing, mechanics, and manufacturing.
+* [Engineering and Technology](engineering-and-technology/README.md) - Applied sciences, computing, mechanics, and manufacturing.
 
-* [Social Sciences and Humanities](social-sciences-and-humanities/README.md) — Economics, law, history, linguistics, and psychology.
+* [Social Sciences and Humanities](social-sciences-and-humanities/README.md) - Economics, law, history, linguistics, and psychology.
+
+## Core Concepts
+
+* **Top-Down Coordinate Map:** Heliview (`Helicopter view`, `hv`) provides a single entry point from which any human knowledge domain or applied skill can be reached through a balanced hierarchy.
+
+* **Pure Structure Over Content:** The graph maps domain boundaries, prerequisites, and conceptual pillars while delegating primary materials to external search anchors.
+
+## Connections
+
+* None
+
+## Search Anchors
+
+* [Classification of human knowledge and academic disciplines](?search=Classification+of+human+knowledge+and+academic+disciplines)
