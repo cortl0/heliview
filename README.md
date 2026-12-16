@@ -8,7 +8,7 @@ Heliview (`Helicopter view`, `hv`) is an open, top-down navigational map of huma
 
 * **[Browse Graph Root (`data/README.md`)](data/README.md)** - Navigate the raw Markdown knowledge topology directly in GitHub.
 
-* **[Heliview Manifesto (`data/meta/README.md`)](data/meta/README.md)** - Read the core architectural principles, topology rules, and boundary laws.
+* **[Heliview Manifesto (`MANIFESTO.md`)](MANIFESTO.md)** - Read the core architectural principles, topology rules, and boundary laws.
 
 ## Contributing & Licenses
 

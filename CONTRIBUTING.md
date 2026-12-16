@@ -1,39 +1,24 @@
 # Contributing to Heliview
 
-Thank you for helping map human knowledge. Before submitting a Pull Request, please ensure your changes strictly follow the [Heliview Manifesto](data/meta/README.md) and match the canonical [Node Template](data/meta/node-template/README.md).
+All knowledge graph contributions inside `data/` must comply with the laws defined in the [Heliview Manifesto](MANIFESTO.md) and follow the layout of the [Node Template](NODE_TEMPLATE.md).
 
-## Checklist for New Nodes
+## 1. Pull Request Checklist
 
-1. **Uniform Directory Nodes:** Every node inside `data/` must be a directory containing `README.md` (`node-name/README.md`). Standalone `.md` files outside `README.md` are prohibited so terminal nodes can gain children without breaking paths.
+* **1.1. Directory & Schema Compliance:** Create every new node as `data/.../node-name/README.md` matching [Node Template](NODE_TEMPLATE.md) (see Manifesto `1.2`, `1.4`-`1.7`).
 
-2. **Canonical Schema & No Dead Ends:** Every node without exception must follow the exact structure: `# Node Title`, `↑ [Parent Node Title](../README.md)` (or `README.md` at the graph root), followed immediately by `## Child Nodes`, `## Core Concepts`, `## Connections`, and `## Search Anchors` with no introductory paragraphs. `## Core Concepts` is always required, `## Connections` is optional without restrictions, and every node must populate at least one of `## Child Nodes` or `## Search Anchors` (inclusive OR rule, using `* None` for any empty optional section).
+* **1.2. Boundary & Connection Hygiene:** Respect the Boundary Law and verify that `## Connections` obeys the optionality rule, the limit of up to 7 items, **Asymmetry**, and **Abstraction Climbing** (see Manifesto `1.7`, `1.8`, `2.1`, `2.2`).
 
-3. **English Only:** All graph nodes must be written in clear, concise English.
+* **1.3. Search Anchors & Red Links:** Structure anchors around the three recommended roles without external URIs or brand names, and remove `🔴` from the parent node in the same commit when creating a planned node (see Manifesto `2.3`, `2.4`, `2.5`).
 
-4. **Double Enter:** Always leave a single blank line between paragraphs, headings, and list items. Never use single `Enter` line breaks or multiple consecutive blank lines.
+* **1.4. Text Formatting:** Write in clear English using strictly double `Enter` between elements and standard ASCII minus `-` only (see Manifesto `3.1`, `3.2`, `3.3`).
 
-5. **Relative Hierarchy & Root-Anchored Connections:** Use `↑ [Parent Node Title](../README.md)` for the parent link and `child-node/README.md` for children in `## Child Nodes`. All cross-domain links in `## Connections` must use graph-root paths ending with `/README.md` (for example, `/data/other-branch/node/README.md`).
+## 2. Git Workflow & Local Preview
 
-6. **ASCII Minus Only:** Use only the standard ASCII minus (`-`) for separators and compound words. Non-ASCII typographic dashes and hyphens (`em-dash`, `en-dash`, minus signs) are prohibited.
+* **2.1. Commit Convention:** Prefix commits that add or modify knowledge graph nodes inside `data/` with `data:` (for example, `data: add chemistry and biology nodes`). Use standard prefixes (`feat:`, `fix:`, `chore:`, `docs:`) for documentation, mirror site, and CI changes.
 
-7. **Zero URIs & Brands:** Never include external URIs (any protocol schemes such as HTTP, HTTPS, FTP, etc.), domain names, or specific commercial platform names inside graph files. Use semantic search triggers: `[Query Label](?search=url+encoded+query)`.
+* **2.2. Automated CI Validation:** Every push and pull request to `main` runs `.github/workflows/validate.yml` to enforce structural rules inside `data/`. Modifications outside `data/**/README.md` trigger an infrastructure review warning.
 
-8. **Respect the Boundary Law:** Stop branching when reaching a specific tool or discipline. Do not write tutorials, API references, or step-by-step guides.
+* **2.3. Mirror Site & Translation:** The repository renders live via GitHub Pages (`index.html`). Built-in translation, side-by-side comparison, and search engine selection work client-side without modifying repository files.
 
-9. **Red Links (`🔴`):** When creating a node listed as `🔴` in its parent, remove the `🔴` marker from the parent file in the same commit.
+* **2.4. Local HTTP Preview:** Opening `index.html` directly from a file manager (`file:`) blocks Markdown loading due to browser CORS restrictions. Serve the repository root over HTTP (`python3 -m http.server 8000`) and open `localhost:8000` in your browser.
 
-10. **Commit Convention:** Prefix commits that add or modify knowledge graph nodes inside `data/` with `data:` (for example, `data: add formal sciences branch`). Use standard prefixes (`feat:`, `fix:`, `chore:`, `docs:`) for mirror site and CI changes.
-
-## Mirror Site & Translation
-
-The repository renders live via GitHub Pages (`index.html`). Built-in translation, side-by-side comparison, and search engine selection work client-side without modifying repository files.
-
-## Local Preview
-
-Opening `index.html` directly from a file manager (`file:`) blocks loading Markdown nodes due to browser security restrictions (CORS). To preview the graph locally, serve the repository root over HTTP:
-
-1. Open a terminal in the `heliview` root directory.
-
-2. Run `python3 -m http.server 8000` (or use any local HTTP server).
-
-3. Open `localhost:8000` in your browser.

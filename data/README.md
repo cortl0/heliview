@@ -4,8 +4,6 @@
 
 ## Child Nodes
 
-* [Meta](meta/README.md) - The core idea, architecture, topology rules, and boundary laws of Heliview.
-
 * [Formal Sciences](formal-sciences/README.md) - Mathematics, logic, systems theory, and theoretical computer science.
 
 * [Natural Sciences](natural-sciences/README.md) - Physics, chemistry, biology, and earth sciences.
