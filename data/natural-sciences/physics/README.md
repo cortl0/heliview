@@ -4,19 +4,21 @@
 
 ## Child Nodes
 
-* None
+* 🔴 [Classical Mechanics](classical-mechanics/README.md) - Kinematics, Newtonian dynamics, conservation laws, and rigid-body motion.
+
+* 🔴 [Electromagnetism and Optics](electromagnetism-and-optics/README.md) - Electric and magnetic fields, Maxwell's equations, waves, and optics.
+
+* [Thermodynamics and Statistical Mechanics](thermodynamics/README.md) - Heat, work, entropy, thermodynamic laws, and statistical ensembles.
+
+* 🔴 [Relativity and Gravitation](relativity-and-gravitation/README.md) - Special relativity, spacetime geometry, and general relativity.
+
+* 🔴 [Quantum Mechanics](quantum-mechanics/README.md) - Wave-particle duality, quantum states, uncertainty principle, and subatomic systems.
 
 ## Core Concepts
 
-* **Classical Mechanics:** Kinematics, Newtonian dynamics, conservation laws, Lagrangian and Hamiltonian formulations, and rigid-body motion.
+* **Fundamental Laws of Nature:** Mathematical models describing the behavior of matter, energy, space, and time across microscopic and cosmic scales.
 
-* **Electromagnetism and Optics:** Electric and magnetic fields, Maxwell's equations, electromagnetic waves, and wave-ray optics.
-
-* **Thermodynamics and Statistical Mechanics:** Heat, work, entropy, laws of thermodynamics, and macroscopic behavior from microscopic ensembles.
-
-* **Relativity and Gravitation:** Special relativity, spacetime geometry, and general relativity describing gravitational interactions.
-
-* **Quantum Mechanics:** Wave-particle duality, quantum states, uncertainty principle, and atomic and subatomic phenomena.
+* **Symmetry and Conservation:** Deep connection between continuous symmetries of physical systems and conservation of energy, momentum, and charge.
 
 ## Connections
 
