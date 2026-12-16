@@ -6,9 +6,9 @@
 
 * [Meta](meta/README.md) - The core idea, architecture, topology rules, and boundary laws of Heliview.
 
-* 🔴 [Formal Sciences](formal-sciences/README.md) - Mathematics, logic, systems theory, and theoretical computer science.
+* [Formal Sciences](formal-sciences/README.md) - Mathematics, logic, systems theory, and theoretical computer science.
 
-* 🔴 [Natural Sciences](natural-sciences/README.md) - Physics, chemistry, biology, and earth sciences.
+* [Natural Sciences](natural-sciences/README.md) - Physics, chemistry, biology, and earth sciences.
 
 * [Engineering and Technology](engineering-and-technology/README.md) - Applied sciences, computing, mechanics, and manufacturing.
 
