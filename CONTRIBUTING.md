@@ -1,6 +1,6 @@
 # Contributing to Heliview
 
-Thank you for helping map human knowledge. Before submitting a Pull Request, please ensure your changes strictly follow the [Heliview Manifesto](data/meta/README.md) and match one of the canonical blueprints: [Full Node Template](data/meta/full-node-template/README.md), [Branch Node Template](data/meta/branch-node-template/README.md), or [Leaf Node Template](data/meta/leaf-node-template/README.md).
+Thank you for helping map human knowledge. Before submitting a Pull Request, please ensure your changes strictly follow the [Heliview Manifesto](data/meta/README.md) and match one of the canonical blueprints: [Full Node Template](data/meta/full-node-template/README.md), [Empty Node Template](data/meta/empty-node-template/README.md).
 
 ## Checklist for New Nodes
 

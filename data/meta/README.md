@@ -6,9 +6,7 @@
 
 * [Full Node Template](full-node-template/README.md) - Canonical four-section blueprint showing all sections populated.
 
-* [Branch Node Template](branch-node-template/README.md) - Minimal valid node with child nodes and `* None` in optional sections.
-
-* [Leaf Node Template](leaf-node-template/README.md) - Minimal valid terminal node (`## Nodes` set to `* None`) with mandatory core concepts and search anchors.
+* [Empty Node Template](empty-node-template/README.md) - Minimal valid node with `* None` in optional sections.
 
 ## Core Concepts
 
