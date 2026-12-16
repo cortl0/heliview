@@ -22,7 +22,7 @@
 
 ## Connections
 
-* 🔴 [Formal Sciences](/data/formal-sciences/README.md) - Computability theory, discrete mathematics, and algorithms.
+* [Formal Sciences](/data/formal-sciences/README.md) - Computability theory, discrete mathematics, and algorithms.
 
 ## Search Anchors
 

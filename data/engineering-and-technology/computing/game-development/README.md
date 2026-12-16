@@ -20,7 +20,9 @@
 
 * [Video Games](/data/social-sciences-and-humanities/arts-and-media/video-games/README.md) - Creative, design, and cultural domain realized by game engineering.
 
-* 🔴 [Formal Sciences](/data/formal-sciences/README.md) - Linear algebra (vectors, matrices, quaternions) and discrete mathematics.
+* [Mathematics](/data/formal-sciences/mathematics/README.md) - Linear algebra (vectors, matrices, quaternions) and discrete mathematics.
+
+* [Physics](/data/natural-sciences/physics/README.md) - Classical mechanics, kinematics, and rigid-body dynamics for physical simulation.
 
 ## Search Anchors
 

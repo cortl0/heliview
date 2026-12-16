@@ -20,9 +20,9 @@
 
 ## Connections
 
-* 🔴 [Formal Sciences](/data/formal-sciences/README.md) - Mathematical modeling, optimization, and logic.
+* [Formal Sciences](/data/formal-sciences/README.md) - Mathematical modeling, optimization, and logic.
 
-* 🔴 [Natural Sciences](/data/natural-sciences/README.md) - Physical laws and material properties underlying engineered systems.
+* [Natural Sciences](/data/natural-sciences/README.md) - Physical laws and material properties underlying engineered systems.
 
 ## Search Anchors
 

@@ -20,7 +20,7 @@
 
 ## Connections
 
-* 🔴 [Formal Sciences](/data/formal-sciences/README.md) - Game theory, statistics, and formal logic applied to social systems.
+* [Formal Sciences](/data/formal-sciences/README.md) - Game theory, statistics, and formal logic applied to social systems.
 
 ## Search Anchors
 
