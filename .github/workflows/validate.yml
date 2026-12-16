@@ -114,7 +114,7 @@ jobs:
                           if line == "## Core Concepts" and first_item == "* None":
                               errors.append(f"❌ Section ## Core Concepts in {path} cannot be \x27* None\x27 (must always be populated)")
                   elif in_connections and line != "* None":
-                      if not re.search(r"\]\(/data/[^)]+/README\.md\)", line):
+                      if not re.search(r"\]\(/data/(?:[^)]+/)?README\.md\)", line):
                           errors.append(f"❌ Invalid connection path in {path}: \x27{line}\x27 must start with \x27/data/\x27 and end with \x27/README.md\x27")
 
               if sections_map.get("## Nodes") == "* None" and sections_map.get("## Search Anchors") == "* None":
