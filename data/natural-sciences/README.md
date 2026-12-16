@@ -6,11 +6,11 @@
 
 * [Physics](physics/README.md) - Matter, energy, fundamental forces, space, and time.
 
-* 🔴 [Chemistry](chemistry/README.md) - Composition, structure, properties, and reactions of atomic and molecular matter.
+* [Chemistry](chemistry/README.md) - Composition, structure, properties, and reactions of atomic and molecular matter.
 
-* 🔴 [Biology](biology/README.md) - Living organisms, cellular processes, genetics, evolution, and ecosystems.
+* [Biology](biology/README.md) - Living organisms, cellular processes, genetics, evolution, and ecosystems.
 
-* 🔴 [Earth and Space Sciences](earth-and-space-sciences/README.md) - Geology, meteorology, oceanography, and astronomy.
+* [Earth and Space Sciences](earth-and-space-sciences/README.md) - Geology, meteorology, oceanography, and astronomy.
 
 ## Core Concepts
 

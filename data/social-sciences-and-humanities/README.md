@@ -12,7 +12,7 @@
 
 * 🔴 [Psychology and Cognitive Science](psychology-and-cognitive-science/README.md) - Human perception, behavior, decision-making, and learning.
 
-* 🔴 [History and Linguistics](history-and-linguistics/README.md) - Human past, civilizations, language structure, and cultural evolution.
+* [History and Linguistics](history-and-linguistics/README.md) - Human past, civilizations, language structure, and cultural evolution.
 
 ## Core Concepts
 
