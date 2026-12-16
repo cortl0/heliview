@@ -18,4 +18,4 @@
 
 ## Search Anchors
 
-* [Timeless conceptual search query](?search=Timeless+conceptual+search+query) - Required when Nodes is None, otherwise optional (`* None` if empty, OR rule in CONTRIBUTING.md).
+* [Timeless conceptual search query](?search=Timeless+conceptual+search+query) - Required when Child Nodes is None, otherwise optional (`* None` if empty, OR rule in CONTRIBUTING.md).
