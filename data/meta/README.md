@@ -8,7 +8,7 @@
 
 ## Core Concepts
 
-* **Core Purpose:** Defines the architectural principles, structural guidelines, and evolution rules of the Heliview (`hv`) knowledge graph.
+* **Core Purpose:** Defines the architectural principles, structural guidelines, and evolution rules of the Heliview knowledge graph.
 
 * **Pure Topology Principle:** Heliview stores exclusively the map and structure of knowledge - never textbooks, tutorials, or media files - and remains decoupled from external services.
 
