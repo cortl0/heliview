@@ -18,6 +18,8 @@
 
 * [C++](/data/engineering-and-technology/computing/programming-languages/cpp/README.md) - Industry-standard systems language for performance-critical game engines.
 
+* [Spatial Audio and HRTF](/data/engineering-and-technology/computing/spatial-audio-and-hrtf/README.md) - 3D positional audio rendering and binaural immersion in interactive worlds.
+
 * [Mathematics](/data/formal-sciences/mathematics/README.md) - Linear algebra (vectors, matrices, quaternions) and discrete mathematics.
 
 * [Physics](/data/natural-sciences/physics/README.md) - Classical mechanics, kinematics, and rigid-body dynamics for physical simulation.

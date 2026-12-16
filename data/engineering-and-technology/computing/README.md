@@ -4,21 +4,23 @@
 
 ## Child Nodes
 
+* 🔴 [Hardware](hardware/README.md) - Computer architecture, digital logic, processors, memory hardware, and specialized accelerators.
+
+* 🔴 [Software](software/README.md) - Operating systems, software engineering, databases, and artificial intelligence systems.
+
+* 🔴 [Networks and Distributed Systems](networks-and-distributed-systems/README.md) - Communication protocols, distributed infrastructure, cloud computing, and cybersecurity.
+
 * [Programming Languages](programming-languages/README.md) - Formal notations, type systems, and paradigms for expressing computation.
 
 * [Game Development](game-development/README.md) - Real-time simulation engines, rendering pipelines, physics, and interactive software architecture.
 
-* 🔴 [Computer Architecture](computer-architecture/README.md) - Processors, memory hierarchies, instruction sets, and hardware interfaces.
-
-* 🔴 [Operating Systems](operating-systems/README.md) - Resource management, process scheduling, file systems, and kernels.
-
-* 🔴 [Software Engineering](software-engineering/README.md) - System design, testing, architecture patterns, and lifecycle management.
-
-* 🔴 [Computer Networks and Security](networks-and-security/README.md) - Communication protocols, distributed infrastructure, and cryptography.
+* [Spatial Audio and HRTF](spatial-audio-and-hrtf/README.md) - Binaural sound synthesis, head-related transfer functions, and 3D acoustic rendering.
 
 ## Core Concepts
 
-* **Information Processing and Simulation:** The design and construction of hardware and software systems for structuring, transforming, and communicating data.
+* **Information Processing and Simulation:** The design and construction of hardware, networks, formal notations, and real-time engines for structuring, transforming, and communicating data.
+
+* **Layered Abstraction:** Separation of physical computation machinery from system and application software, network protocols, and sensory simulation.
 
 ## Connections
 
