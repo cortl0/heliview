@@ -6,13 +6,13 @@ Thank you for helping map human knowledge. Before submitting a Pull Request, ple
 
 1. **Uniform Directory Nodes:** Every node inside `data/` must be a directory containing `README.md` (`node-name/README.md`). Standalone `.md` files outside `README.md` are prohibited so terminal nodes can gain children without breaking paths.
 
-2. **Canonical Schema & No Dead Ends:** Every node without exception must follow the exact structure: `# Node Title`, `↑ [Parent Node Title](../README.md)` (or `README.md` at the graph root), followed immediately by `## Nodes`, `## Core Concepts`, `## Connections`, and `## Search Anchors` with no introductory paragraphs. `## Core Concepts` is always required, `## Connections` is optional without restrictions, and every node must populate at least one of `## Nodes` or `## Search Anchors` (inclusive OR rule, using `* None` for any empty optional section).
+2. **Canonical Schema & No Dead Ends:** Every node without exception must follow the exact structure: `# Node Title`, `↑ [Parent Node Title](../README.md)` (or `README.md` at the graph root), followed immediately by `## Child Nodes`, `## Core Concepts`, `## Connections`, and `## Search Anchors` with no introductory paragraphs. `## Core Concepts` is always required, `## Connections` is optional without restrictions, and every node must populate at least one of `## Child Nodes` or `## Search Anchors` (inclusive OR rule, using `* None` for any empty optional section).
 
 3. **English Only:** All graph nodes must be written in clear, concise English.
 
 4. **Double Enter:** Always leave a single blank line between paragraphs, headings, and list items. Never use single `Enter` line breaks or multiple consecutive blank lines.
 
-5. **Relative Hierarchy & Root-Anchored Connections:** Use `↑ [Parent Node Title](../README.md)` for the parent link and `child-node/README.md` for children in `## Nodes`. All cross-domain links in `## Connections` must use graph-root paths ending with `/README.md` (for example, `/data/other-branch/node/README.md`).
+5. **Relative Hierarchy & Root-Anchored Connections:** Use `↑ [Parent Node Title](../README.md)` for the parent link and `child-node/README.md` for children in `## Child Nodes`. All cross-domain links in `## Connections` must use graph-root paths ending with `/README.md` (for example, `/data/other-branch/node/README.md`).
 
 6. **ASCII Minus Only:** Use only the standard ASCII minus (`-`) for separators and compound words. Non-ASCII typographic dashes and hyphens (`em-dash`, `en-dash`, minus signs) are prohibited.
 

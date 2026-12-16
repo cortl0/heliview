@@ -2,7 +2,7 @@
 
 ↑ [Formal Sciences](../README.md)
 
-## Nodes
+## Child Nodes
 
 * None
 

@@ -2,7 +2,7 @@
 
 ↑ [Computing](../README.md)
 
-## Nodes
+## Child Nodes
 
 * [C++](cpp/README.md) - Multi-paradigm compiled language offering zero-overhead abstractions and direct memory management.
 

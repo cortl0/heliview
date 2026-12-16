@@ -2,7 +2,7 @@
 
 ↑ [Parent Node Title](../README.md)
 
-## Nodes
+## Child Nodes
 
 * [Child Node Title](child-node/README.md) - Brief scope definition. Required when Search Anchors is None, otherwise optional (`* None` if empty, OR rule in CONTRIBUTING.md).
 

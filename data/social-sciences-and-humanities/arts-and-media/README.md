@@ -2,7 +2,7 @@
 
 ↑ [Social Sciences and Humanities](../README.md)
 
-## Nodes
+## Child Nodes
 
 * [Video Games](video-games/README.md) - Interactive digital medium combining game design, narrative systems, audiovisual art, and player agency.
 

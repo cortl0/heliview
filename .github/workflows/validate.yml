@@ -51,7 +51,7 @@ jobs:
           uri_pattern = re.compile(r"[a-zA-Z][a-zA-Z0-9+.-]*:" + r"//")
           bad_dashes = re.compile(r"[\u2010-\u2015\u2212\u2043\ufe63\uff0d]")
           required_sections = [
-              "## Nodes",
+              "## Child Nodes",
               "## Core Concepts",
               "## Connections",
               "## Search Anchors",
@@ -94,8 +94,8 @@ jobs:
                   errors.append(f"❌ Multiple H1 headings found in {path}: {h1_headings}")
 
               expected_parent_regex = r"^↑ \[Heliview\]\(README\.md\)$" if path == "data/README.md" else r"^↑ \[[^\]]+\]\(\.\./README\.md\)$"
-              if len(non_empty) < 3 or not re.match(expected_parent_regex, non_empty[1]) or non_empty[2] != "## Nodes":
-                  errors.append(f"❌ Invalid header structure in {path}: expected # Title -> ↑ [Parent](...) -> ## Nodes")
+              if len(non_empty) < 3 or not re.match(expected_parent_regex, non_empty[1]) or non_empty[2] != "## Child Nodes":
+                  errors.append(f"❌ Invalid header structure in {path}: expected # Title -> ↑ [Parent](...) -> ## Child Nodes")
 
               h2_headings = [l for l in non_empty if l.startswith("## ")]
               if h2_headings != required_sections:
@@ -117,8 +117,8 @@ jobs:
                       if not re.search(r"\]\(/data/(?:[^)]+/)?README\.md\)", line):
                           errors.append(f"❌ Invalid connection path in {path}: \x27{line}\x27 must start with \x27/data/\x27 and end with \x27/README.md\x27")
 
-              if sections_map.get("## Nodes") == "* None" and sections_map.get("## Search Anchors") == "* None":
-                  errors.append(f"❌ Dead-end node in {path}: terminal nodes (## Nodes = * None) must populate ## Search Anchors")
+              if sections_map.get("## Child Nodes") == "* None" and sections_map.get("## Search Anchors") == "* None":
+                  errors.append(f"❌ Dead-end node in {path}: terminal nodes (## Child Nodes = * None) must populate ## Search Anchors")
 
           if errors:
               print("\n".join(errors))

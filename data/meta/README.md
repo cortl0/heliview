@@ -2,19 +2,19 @@
 
 ↑ [Heliview](../README.md)
 
-## Nodes
+## Child Nodes
 
 * [Node Template](node-template/README.md) - Single canonical four-section blueprint defining syntax and rules for all graph nodes.
 
 ## Core Concepts
 
-* **Core Purpose:** Defines the architectural principles, structural guidelines, and evolution rules of the Heliview (`Helicopter view`, `hv`) knowledge graph.
+* **Core Purpose:** Defines the architectural principles, structural guidelines, and evolution rules of the Heliview (`hv`) knowledge graph.
 
 * **Pure Topology Principle:** Heliview stores exclusively the map and structure of knowledge - never textbooks, tutorials, or media files - and remains decoupled from external services.
 
 * **The 3-7 Branching Guideline:** To respect human cognitive limits (Miller's Law, 7 +- 2 items), nodes should aim for 3 to 7 child nodes, triggering semantic grouping on overflow (> 7) or merging on underflow (< 3).
 
-* **Unified Node Schema:** Every node without exception follows a strict header sequence (`# Node Title`, `↑ [Parent Node Title]`) followed immediately by four sections (`Nodes`, `Core Concepts`, `Connections`, `Search Anchors`) with no introductory paragraphs, keeping `Core Concepts` and at least `Nodes` or `Search Anchors` populated.
+* **Unified Node Schema:** Every node without exception follows a strict header sequence (`# Node Title`, `↑ [Parent Node Title]`) followed immediately by four sections (`Child Nodes`, `Core Concepts`, `Connections`, `Search Anchors`) with no introductory paragraphs, keeping `Core Concepts` and at least `Child Nodes` or `Search Anchors` populated.
 
 * **Uniform Directory Topology:** Every node in the graph is represented as a directory containing a `README.md` (`node-name/README.md`), eliminating standalone leaf files and preventing path breakage when a terminal node later expands with children.
 

@@ -2,7 +2,7 @@
 
 ↑ [Heliview](../README.md)
 
-## Nodes
+## Child Nodes
 
 * [Mathematics](mathematics/README.md) - Quantity, structure, space, change, and rigorous deductive proof.
 

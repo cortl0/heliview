@@ -2,7 +2,7 @@
 
 ↑ [Heliview](../README.md)
 
-## Nodes
+## Child Nodes
 
 * [Computing](computing/README.md) - Computer architecture, software engineering, programming languages, and interactive systems.
 

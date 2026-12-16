@@ -2,7 +2,7 @@
 
 ↑ [Heliview](../README.md)
 
-## Nodes
+## Child Nodes
 
 * [Arts and Media](arts-and-media/README.md) - Visual arts, music, literature, cinema, and interactive digital mediums.
 

@@ -2,7 +2,7 @@
 
 ↑ [Arts and Media](../README.md)
 
-## Nodes
+## Child Nodes
 
 * None
 

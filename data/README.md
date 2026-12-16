@@ -2,7 +2,7 @@
 
 ↑ [Heliview](README.md)
 
-## Nodes
+## Child Nodes
 
 * [Meta](meta/README.md) - The core idea, architecture, topology rules, and boundary laws of Heliview.
 

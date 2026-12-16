@@ -2,7 +2,7 @@
 
 ↑ [Engineering and Technology](../README.md)
 
-## Nodes
+## Child Nodes
 
 * [Programming Languages](programming-languages/README.md) - Formal notations, type systems, and paradigms for expressing computation.
 
