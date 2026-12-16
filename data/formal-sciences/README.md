@@ -22,11 +22,7 @@
 
 ## Connections
 
-* [Engineering and Technology](/data/engineering-and-technology/README.md) - Applied mathematical modeling, optimization, and formal verification.
-
-* [Natural Sciences](/data/natural-sciences/README.md) - Mathematical formulation of physical laws and quantitative analysis.
-
-* [Social Sciences and Humanities](/data/social-sciences-and-humanities/README.md) - Game theory, econometrics, and formal linguistics.
+* None
 
 ## Search Anchors
 

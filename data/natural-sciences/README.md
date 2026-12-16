@@ -22,8 +22,6 @@
 
 * [Formal Sciences](/data/formal-sciences/README.md) - Mathematical modeling, differential equations, and statistical hypothesis testing.
 
-* [Engineering and Technology](/data/engineering-and-technology/README.md) - Scientific foundation translated into practical machines, materials, and instruments.
-
 ## Search Anchors
 
 * [Branches of natural science and empirical methodology](?search=Branches+of+natural+science+and+empirical+methodology)

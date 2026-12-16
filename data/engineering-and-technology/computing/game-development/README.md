@@ -18,8 +18,6 @@
 
 * [C++](/data/engineering-and-technology/computing/programming-languages/cpp/README.md) - Industry-standard systems language for performance-critical game engines.
 
-* [Video Games](/data/social-sciences-and-humanities/arts-and-media/video-games/README.md) - Creative, design, and cultural domain realized by game engineering.
-
 * [Mathematics](/data/formal-sciences/mathematics/README.md) - Linear algebra (vectors, matrices, quaternions) and discrete mathematics.
 
 * [Physics](/data/natural-sciences/physics/README.md) - Classical mechanics, kinematics, and rigid-body dynamics for physical simulation.

@@ -20,11 +20,7 @@
 
 ## Connections
 
-* [Physics](/data/natural-sciences/physics/README.md) - Differential equations, vector calculus, and group theory underlying physical laws.
-
-* [Game Development](/data/engineering-and-technology/computing/game-development/README.md) - Vectors, matrices, quaternions, and spatial geometry for real-time 3D engines.
-
-* [C++](/data/engineering-and-technology/computing/programming-languages/cpp/README.md) - Generic algebraic concepts, type theory, and numerical algorithms.
+* None
 
 ## Search Anchors
 

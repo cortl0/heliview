@@ -16,8 +16,6 @@
 
 ## Connections
 
-* [Game Development](/data/engineering-and-technology/computing/game-development/README.md) - Primary systems language for real-time game engines and graphics pipelines.
-
 * [Mathematics](/data/formal-sciences/mathematics/README.md) - Generic algebraic concepts, type theory, and numerical algorithms.
 
 * 🔴 [Computer Architecture](/data/engineering-and-technology/computing/computer-architecture/README.md) - CPU caches, pointers, virtual memory, and stack versus heap allocation.
