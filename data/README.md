@@ -26,4 +26,8 @@
 
 ## Search Anchors
 
-* [Classification of human knowledge and academic disciplines](?search=Classification+of+human+knowledge+and+academic+disciplines)
+* [Outline of human knowledge and academic disciplines](?search=Outline+of+human+knowledge+and+academic+disciplines)
+
+* [Classification of applied arts, trades, and practical skills](?search=Classification+of+applied+arts+trades+and+practical+skills)
+
+* [Universal knowledge organization and taxonomy systems](?search=Universal+knowledge+organization+and+taxonomy+systems)
