@@ -1,12 +1,12 @@
 # Contributing to Heliview
 
-Thank you for helping map human knowledge. Before submitting a Pull Request, please ensure your changes strictly follow the [Heliview Manifesto](data/meta/README.md) and match one of the canonical blueprints: [Full Node Template](data/meta/full-node-template/README.md), [Empty Node Template](data/meta/empty-node-template/README.md).
+Thank you for helping map human knowledge. Before submitting a Pull Request, please ensure your changes strictly follow the [Heliview Manifesto](data/meta/README.md) and match the canonical [Node Template](data/meta/node-template/README.md).
 
 ## Checklist for New Nodes
 
 1. **Uniform Directory Nodes:** Every node inside `data/` must be a directory containing `README.md` (`node-name/README.md`). Standalone `.md` files outside `README.md` are prohibited so terminal nodes can gain children without breaking paths.
 
-2. **Canonical Schema & No Dead Ends:** Every node without exception must follow the exact structure: `# Node Title`, `↑ [Parent Node Title](../README.md)` (or `README.md` at the graph root), followed immediately by `## Nodes`, `## Core Concepts`, `## Connections`, and `## Search Anchors` with no introductory paragraphs. `## Core Concepts` must always be populated, and every node must populate either `## Nodes` or `## Search Anchors` (use `* None` only for empty optional sections).
+2. **Canonical Schema & No Dead Ends:** Every node without exception must follow the exact structure: `# Node Title`, `↑ [Parent Node Title](../README.md)` (or `README.md` at the graph root), followed immediately by `## Nodes`, `## Core Concepts`, `## Connections`, and `## Search Anchors` with no introductory paragraphs. `## Core Concepts` is always required, `## Connections` is optional without restrictions, and every node must populate at least one of `## Nodes` or `## Search Anchors` (inclusive OR rule, using `* None` for any empty optional section).
 
 3. **English Only:** All graph nodes must be written in clear, concise English.
 

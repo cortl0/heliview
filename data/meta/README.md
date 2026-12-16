@@ -4,9 +4,7 @@
 
 ## Nodes
 
-* [Full Node Template](full-node-template/README.md) - Canonical four-section blueprint showing all sections populated.
-
-* [Empty Node Template](empty-node-template/README.md) - Minimal valid node with `* None` in optional sections.
+* [Node Template](node-template/README.md) - Single canonical four-section blueprint defining syntax and rules for all graph nodes.
 
 ## Core Concepts
 
