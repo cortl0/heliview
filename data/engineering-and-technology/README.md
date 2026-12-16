@@ -1,17 +1,29 @@
 # Engineering and Technology
 
-↑ [Heliview (Root)](../README.md)
+↑ [Heliview](../README.md)
 
-The application of scientific and mathematical principles to design, build, and maintain structures, machines, systems, and computational tools.
+## Nodes
 
-## Branches
+* [Computing](computing/README.md) - Computer architecture, software engineering, programming languages, and interactive systems.
 
-* [Computing](computing/README.md) — Computer architecture, software engineering, programming languages, and interactive systems.
+* 🔴 [Mechanical and Aerospace Engineering](mechanical-and-aerospace/README.md) - Mechanics, thermodynamics, robotics, and propulsion systems.
 
-* 🔴 [Mechanical and Aerospace Engineering](mechanical-and-aerospace/README.md) — Mechanics, thermodynamics, robotics, and propulsion systems.
+* 🔴 [Electrical and Electronic Engineering](electrical-and-electronic/README.md) - Circuits, power systems, semiconductors, and signal processing.
 
-* 🔴 [Electrical and Electronic Engineering](electrical-and-electronic/README.md) — Circuits, power systems, semiconductors, and signal processing.
+* 🔴 [Civil and Architectural Engineering](civil-and-architectural/README.md) - Infrastructure, structural design, urban systems, and construction.
 
-* 🔴 [Civil and Architectural Engineering](civil-and-architectural/README.md) — Infrastructure, structural design, urban systems, and construction.
+* 🔴 [Chemical and Materials Engineering](chemical-and-materials/README.md) - Industrial processes, metallurgy, polymers, and nanotechnology.
 
-* 🔴 [Chemical and Materials Engineering](chemical-and-materials/README.md) — Industrial processes, metallurgy, polymers, and nanotechnology.
+## Core Concepts
+
+* **Applied Design and Synthesis:** The systematic application of scientific and mathematical principles to design, build, and maintain structures, machines, and computational systems.
+
+## Connections
+
+* 🔴 [Formal Sciences](/data/formal-sciences/README.md) - Mathematical modeling, optimization, and logic.
+
+* 🔴 [Natural Sciences](/data/natural-sciences/README.md) - Physical laws and material properties underlying engineered systems.
+
+## Search Anchors
+
+* [Branches of engineering and applied technology overview](?search=Branches+of+engineering+and+applied+technology+overview)

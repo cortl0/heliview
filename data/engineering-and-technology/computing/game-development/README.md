@@ -1,0 +1,31 @@
+# Game Development
+
+↑ [Computing](../README.md)
+
+## Nodes
+
+* None
+
+## Core Concepts
+
+* **Real-Time Rendering:** GPU pipelines, shaders, spatial partitioning, and lighting models operating within strict frame budgets.
+
+* **Simulation and Physics:** Fixed-timestep game loops, rigid-body dynamics, collision detection, and pathfinding.
+
+* **Engine Architecture:** Entity-component systems (ECS), asset streaming, audio mixing, and deterministic networking.
+
+## Connections
+
+* [C++](/data/engineering-and-technology/computing/programming-languages/cpp/README.md) - Industry-standard systems language for performance-critical game engines.
+
+* [Video Games](/data/social-sciences-and-humanities/arts-and-media/video-games/README.md) - Creative, design, and cultural domain realized by game engineering.
+
+* 🔴 [Formal Sciences](/data/formal-sciences/README.md) - Linear algebra (vectors, matrices, quaternions) and discrete mathematics.
+
+## Search Anchors
+
+* [Game engine architecture and real-time rendering fundamentals](?search=Game+engine+architecture+and+real-time+rendering+fundamentals)
+
+* [Game programming patterns and entity component systems](?search=Game+programming+patterns+and+entity+component+systems)
+
+* [3D math primer for graphics and game development](?search=3D+math+primer+for+graphics+and+game+development)

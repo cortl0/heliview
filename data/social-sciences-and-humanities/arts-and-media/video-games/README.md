@@ -1,12 +1,10 @@
 # Video Games
 
-↑ [Arts and Media](README.md)
+↑ [Arts and Media](../README.md)
 
-An interactive digital medium and cultural form built upon rule-based systems, player agency, feedback loops, and audiovisual storytelling.
+## Nodes
 
-## Scope in Heliview
-
-In accordance with the Boundary Law, this node maps the **theory, design principles, and genres** of interactive play—leaving individual game titles, walkthroughs, and esports leagues to external sources.
+* None
 
 ## Core Concepts
 
@@ -16,11 +14,13 @@ In accordance with the Boundary Law, this node maps the **theory, design princip
 
 * **Player Experience:** Onboarding, flow state, cognitive load, and social multiplayer dynamics.
 
-## Related Engineering Branch
+## Connections
 
-* [Game Development](../../engineering-and-technology/computing/game-development.md) — Technical implementation, engines, and real-time software architecture.
+* [Game Development](/data/engineering-and-technology/computing/game-development/README.md) - Technical engineering, engines, and real-time software architecture.
 
-## Search Anchors (Handoff Point)
+* 🔴 [Psychology and Cognitive Science](/data/social-sciences-and-humanities/psychology-and-cognitive-science/README.md) - Perception, motivation, and human-computer interaction.
+
+## Search Anchors
 
 * [Game design theory and mechanics dynamics aesthetics framework](?search=Game+design+theory+and+mechanics+dynamics+aesthetics+framework)
 
