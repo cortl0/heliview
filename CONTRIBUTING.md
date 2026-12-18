@@ -16,7 +16,7 @@ All knowledge graph contributions inside `data/` must comply with the laws defin
 
 * **2.1. Commit Convention:** Prefix commits that add or modify knowledge graph nodes inside `data/` with `data:` (for example, `data: add chemistry and biology nodes`). Use standard prefixes (`feat:`, `fix:`, `chore:`, `docs:`) for documentation, mirror site, and CI changes.
 
-* **2.2. Automated CI Validation:** Every push and pull request to `main` runs `.github/workflows/validate.yml` to enforce structural rules inside `data/`. Modifications outside `data/**/README.md` trigger an infrastructure review warning.
+* **2.2. Automated CI Validation:** Every push and pull request to `main` runs `.github/workflows/validate.yml` to enforce structural and formatting rules inside `data/`. Any file inside `data/` other than `README.md` fails the check immediately, while modifications outside `data/**/README.md` trigger an infrastructure review warning.
 
 * **2.3. Mirror Site & Translation:** The repository renders live via GitHub Pages (`index.html`). Built-in translation, side-by-side comparison, and search engine selection work client-side without modifying repository files.
 

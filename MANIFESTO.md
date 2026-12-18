@@ -6,7 +6,7 @@ This document defines the architectural laws, structural topology, and evolution
 
 * **1.1. Pure Topology Principle:** Heliview stores exclusively the map and structure of knowledge - never textbooks, tutorials, or media files - and remains decoupled from external services.
 
-* **1.2. Uniform Directory Topology:** Every node in `data/` is represented as a directory containing a `README.md` (`node-name/README.md`). Standalone `.md` files are prohibited so terminal nodes can expand with children without breaking paths.
+* **1.2. Uniform Directory Topology:** Every node in `data/` is represented exclusively as a directory containing a `README.md` (`node-name/README.md`). All other files inside `data/` (including standalone `.md` files, assets, or hidden files) are strictly prohibited so any terminal node can expand with children without breaking paths.
 
 * **1.3. The 3-7 Branching Guideline:** To respect human cognitive limits (Miller's Law, 7 +- 2 items), branches should aim for 3 to 7 child nodes, triggering semantic grouping on overflow (> 7) or merging on underflow (< 3).
 

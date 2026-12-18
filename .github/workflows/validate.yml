@@ -58,9 +58,13 @@ jobs:
           ]
           errors = []
 
-          for path in glob.glob("data/**/*.md", recursive=True):
+          for path in glob.glob("data/**/*", recursive=True, include_hidden=True):
+              if os.path.isdir(path):
+                  continue
+
               if os.path.basename(path) != "README.md":
-                  errors.append(f"❌ Non-README markdown file found in {path}: every node must be a directory containing README.md")
+                  errors.append(f"❌ Forbidden file found in {path}: only README.md nodes are allowed inside data/")
+                  continue
 
               with open(path, "r", encoding="utf-8") as f:
                   content = f.read().replace("\r\n", "\n")
