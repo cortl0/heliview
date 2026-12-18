@@ -74,6 +74,11 @@
       color: var(--accent);
       text-decoration: none;
     }
+    .hv-nav-link.active {
+      background: #e2e8f0;
+      color: var(--accent);
+      font-weight: 600;
+    }
     select, button {
       border: 1px solid #cbd5e1;
       border-radius: 6px;
@@ -196,6 +201,72 @@
       color: var(--muted);
       font-size: 12px;
     }
+    .hv-tree-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 18px;
+      padding: 10px 14px;
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 13px;
+    }
+    .hv-tree-stats {
+      margin-left: auto;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    ul.hv-tree, ul.hv-tree ul {
+      list-style: none;
+      padding-left: 1.25rem;
+      margin: 0;
+    }
+    ul.hv-tree {
+      padding-left: 0;
+    }
+    ul.hv-tree ul {
+      border-left: 1px solid #cbd5e1;
+      margin-left: 0.45rem;
+      padding-left: 1rem;
+    }
+    .hv-tree-item {
+      margin: 0.35rem 0;
+    }
+    .hv-tree-row {
+      display: inline-flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding: 2px 4px;
+      border-radius: 4px;
+    }
+    .hv-tree-row:hover {
+      background: #f8fafc;
+    }
+    .hv-tree-toggle {
+      display: inline-block;
+      width: 16px;
+      text-align: center;
+      font-size: 11px;
+      color: var(--muted);
+      cursor: pointer;
+      user-select: none;
+    }
+    .hv-tree-desc {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    .hv-tree-item.collapsed > ul {
+      display: none;
+    }
+    .hv-tree-item.collapsed > .hv-tree-row .hv-tree-toggle {
+      transform: rotate(-90deg);
+    }
+    .hv-tree-item.is-planned > .hv-tree-row a {
+      color: #b91c1c;
+    }
     @media (max-width: 768px) {
       body {
         padding: 0 14px 48px;
@@ -225,6 +296,10 @@
       h2 {
         font-size: 1.18rem;
       }
+      .hv-tree-stats {
+        margin-left: 0;
+        width: 100%;
+      }
     }
   </style>
 </head>
@@ -235,8 +310,9 @@
     <div class="hv-controls">
       <span id="hv-status" class="hv-status"></span>
 
-      <a href="#MANIFESTO.md" class="hv-nav-link">Manifesto</a>
-      <a href="#CONTRIBUTING.md" class="hv-nav-link">Contributing</a>
+      <a href="#tree" id="hv-nav-tree" class="hv-nav-link">Graph Map</a>
+      <a href="#MANIFESTO.md" id="hv-nav-manifesto" class="hv-nav-link">Manifesto</a>
+      <a href="#CONTRIBUTING.md" id="hv-nav-contrib" class="hv-nav-link">Contributing</a>
 
       <label class="hv-check-label hidden" id="hv-orig-wrap" title="Show original English side-by-side">
         <input type="checkbox" id="hv-show-orig">
@@ -268,7 +344,7 @@
 
   <footer style="margin-top: 64px; padding-top: 16px; border-top: 1px solid var(--border); font-size: 12px; color: var(--muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px;">
     <span>Heliview - Pure Topology Knowledge Map</span>
-    <span>Copyright © 2026 Ilya Shishkin - <a href="https://github.com/cortl0/heliview" target="_blank" rel="noopener noreferrer">Heliview (GitHub)</a></span>
+    <span>Copyright © 2026 Ilya Shishkin - <a href="https://github.com" target="_blank" rel="noopener noreferrer">Heliview (GitHub)</a></span>
     <span>Licenses: Data (<a href="#LICENSE-DATA">CC BY 4.0</a>), Code (<a href="#LICENSE-CODE">MIT</a>)</span>
   </footer>
 
@@ -280,6 +356,9 @@
     const origWrap = document.getElementById('hv-orig-wrap');
     const swapBtn = document.getElementById('hv-swap-btn');
     const statusEl = document.getElementById('hv-status');
+    const navTree = document.getElementById('hv-nav-tree');
+    const navManifesto = document.getElementById('hv-nav-manifesto');
+    const navContrib = document.getElementById('hv-nav-contrib');
 
     const ENGINES = {
       google: ['https://', 'www.google', '.com/search?q='].join(''),
@@ -292,6 +371,7 @@
     if (localStorage.getItem('hv_lang')) langSelect.value = localStorage.getItem('hv_lang');
     if (localStorage.getItem('hv_show_orig') === 'true') showOrigCheck.checked = true;
     let isSwapped = localStorage.getItem('hv_swapped') === 'true';
+    let cachedGraphTree = null;
 
     function updateLayoutClasses() {
       const isTranslated = langSelect.value !== 'en';
@@ -301,6 +381,12 @@
       document.body.classList.toggle('split-mode', isSplit);
       document.body.classList.toggle('swapped', isSplit && isSwapped);
       swapBtn.classList.toggle('hidden', !isSplit);
+    }
+
+    function updateActiveNav(path) {
+      navTree.classList.toggle('active', path === 'tree');
+      navManifesto.classList.toggle('active', path === 'MANIFESTO.md');
+      navContrib.classList.toggle('active', path === 'CONTRIBUTING.md');
     }
 
     engineSelect.addEventListener('change', () => localStorage.setItem('hv_engine', engineSelect.value));
@@ -351,7 +437,6 @@
         });
         return out;
       };
-
       const blocks = md.trim().split(/\n\s*\n/);
       return blocks.map(block => {
         const lines = block.split('\n').map(l => l.trim()).filter(Boolean);
@@ -367,11 +452,115 @@
       }).join('\n');
     }
 
+    async function crawlGraphTree() {
+      if (cachedGraphTree) return cachedGraphTree;
+
+      const visited = new Set();
+      let activeCount = 0;
+      let plannedCount = 0;
+
+      async function buildNode(path, title, desc, planned) {
+        if (planned) {
+          plannedCount++;
+          return { path, title, desc, planned: true, children: [] };
+        }
+        if (visited.has(path)) {
+          return { path, title, desc, planned: false, children: [] };
+        }
+        visited.add(path);
+        activeCount++;
+
+        try {
+          const res = await fetch(path);
+          if (!res.ok) {
+            activeCount--;
+            plannedCount++;
+            return { path, title, desc, planned: true, children: [] };
+          }
+          const md = await res.text();
+          const lines = md.replace(/\r\n/g, '\n').split('\n').map(l => l.trim()).filter(Boolean);
+
+          const h1 = lines.find(l => l.startsWith('# '));
+          const resolvedTitle = h1 ? h1.slice(2).trim() : title;
+
+          const childStart = lines.indexOf('## Child Nodes');
+          const childSpecs = [];
+          if (childStart !== -1) {
+            for (let i = childStart + 1; i < lines.length; i++) {
+              if (lines[i].startsWith('## ')) break;
+              if (lines[i] === '* None') break;
+              const m = lines[i].match(/^\*\s+(🔴\s+)?\[([^\]]+)\]\(([^)]+)\)(?:\s+-\s+(.*))?$/);
+              if (m) {
+                const isChildPlanned = Boolean(m[1]);
+                const childTitle = m[2].trim();
+                const childPath = resolvePath(path, m[3].trim());
+                const childDesc = m[4] ? m[4].trim() : '';
+                childSpecs.push({ path: childPath, title: childTitle, desc: childDesc, planned: isChildPlanned });
+              }
+            }
+          }
+
+          const children = await Promise.all(
+            childSpecs.map(c => buildNode(c.path, c.title, c.desc, c.planned))
+          );
+
+          return { path, title: resolvedTitle, desc, planned: false, children };
+        } catch (e) {
+          return { path, title, desc, planned: true, children: [] };
+        }
+      }
+
+      const root = await buildNode('data/README.md', 'Heliview', 'Top-Down Coordinate Map', false);
+      cachedGraphTree = { root, activeCount, plannedCount };
+      return cachedGraphTree;
+    }
+
+    function renderTreeHtml(treeData) {
+      const escapeHtml = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
+      function renderBranch(node) {
+        const hasChildren = node.children && node.children.length > 0;
+        const toggleHtml = hasChildren
+          ? '<span class="hv-tree-toggle" title="Toggle branch">▼</span>'
+          : '<span class="hv-tree-toggle" style="cursor:default;opacity:0.4;">•</span>';
+        const badge = node.planned ? '🔴 ' : '';
+        const descHtml = node.desc ? `<span class="hv-tree-desc">- ${escapeHtml(node.desc)}</span>` : '';
+        const childrenHtml = hasChildren
+          ? `<ul>${node.children.map(renderBranch).join('')}</ul>`
+          : '';
+
+        return [
+          `<li class="hv-tree-item ${node.planned ? 'is-planned' : 'is-active'}">`,
+            `<div class="hv-tree-row">`,
+              toggleHtml,
+              `<span>${badge}<a href="#${node.path}">${escapeHtml(node.title)}</a></span>`,
+              descHtml,
+            `</div>`,
+            childrenHtml,
+          `</li>`
+        ].join('');
+      }
+
+      return [
+        '<h1>Heliview Knowledge Graph Map</h1>',
+        '<div class="hv-tree-toolbar">',
+          '<button type="button" data-tree-action="expand">Expand All</button>',
+          '<button type="button" data-tree-action="collapse">Collapse All</button>',
+          '<label class="hv-check-label">',
+            '<input type="checkbox" data-tree-filter="planned-only">',
+            '<span>Show planned backlog (🔴) only</span>',
+          '</label>',
+          `<span class="hv-tree-stats">Active nodes: <strong>${treeData.activeCount}</strong> | Planned tasks (🔴): <strong>${treeData.plannedCount}</strong></span>`,
+        '</div>',
+        `<ul class="hv-tree">${renderBranch(treeData.root)}</ul>`
+      ].join('\n');
+    }
+
     async function translateContainer(containerEl, targetLang) {
       if (targetLang === 'en') return;
       statusEl.textContent = 'Translating...';
 
-      const blocks = Array.from(containerEl.querySelectorAll('h1, h2, h3, p, li, div[style]'))
+      const blocks = Array.from(containerEl.querySelectorAll('h1, h2, h3, p, li:not(.hv-tree-item), .hv-tree-row, div[style]'))
         .filter(el => el.children.length === 0 || el.tagName !== 'DIV');
 
       const host = ['translate', 'googleapis', 'com'].join('.');
@@ -391,7 +580,8 @@
         }
 
         const tags = [];
-        const masked = origHtml.replace(/<(code|strong|em|a)\b[^>]*>[\s\S]*?<\/\1>/gi, (match) => {
+        const masked = origHtml.replace(/<(code|strong|em|a|span)\b[^>]*>[\s\S]*?<\/\1>/gi, (match) => {
+          if (match.includes('hv-tree-desc')) return match;
           const id = tags.length;
           tags.push(match);
           return ` [[${id}]] `;
@@ -497,11 +687,23 @@
       }
       statusEl.textContent = '';
       updateLayoutClasses();
+      updateActiveNav(path);
 
       try {
         if (window.location.protocol === 'file:') {
           throw new Error('FILE_PROTOCOL');
         }
+
+        if (path === 'tree') {
+          statusEl.textContent = 'Building graph tree...';
+          const treeData = await crawlGraphTree();
+          statusEl.textContent = '';
+          const treeHtml = renderTreeHtml(treeData);
+          await renderContent(treeHtml);
+          window.scrollTo(0, 0);
+          return;
+        }
+
         const res = await fetch(path);
         if (!res.ok) throw new Error('404');
         const md = await res.text();
@@ -544,11 +746,49 @@
 
     document.addEventListener('click', (e) => {
       const link = e.target.closest('a.hv-search-anchor');
-      if (!link) return;
-      e.preventDefault();
-      const query = link.getAttribute('href').split('?search=')[1];
-      const base = ENGINES[engineSelect.value] || ENGINES.google;
-      window.open(base + query, '_blank', 'noopener,noreferrer');
+      if (link) {
+        e.preventDefault();
+        const query = link.getAttribute('href').split('?search=')[1];
+        const base = ENGINES[engineSelect.value] || ENGINES.google;
+        window.open(base + query, '_blank', 'noopener,noreferrer');
+        return;
+      }
+
+      const toggle = e.target.closest('.hv-tree-toggle');
+      if (toggle) {
+        const li = toggle.closest('.hv-tree-item');
+        if (li) li.classList.toggle('collapsed');
+        return;
+      }
+
+      const treeBtn = e.target.closest('[data-tree-action]');
+      if (treeBtn) {
+        const action = treeBtn.getAttribute('data-tree-action');
+        const col = treeBtn.closest('.hv-col') || app;
+        col.querySelectorAll('.hv-tree-item').forEach(li => {
+          if (li.querySelector('ul')) {
+            li.classList.toggle('collapsed', action === 'collapse');
+          }
+        });
+      }
+    });
+
+    document.addEventListener('change', (e) => {
+      const filter = e.target.closest('[data-tree-filter="planned-only"]');
+      if (!filter) return;
+      const col = filter.closest('.hv-col') || app;
+      const onlyPlanned = filter.checked;
+      col.querySelectorAll('.hv-tree-item').forEach(li => {
+        if (!onlyPlanned) {
+          li.classList.remove('hidden');
+          return;
+        }
+        const hasPlannedInside = li.classList.contains('is-planned') || li.querySelector('.is-planned') !== null;
+        li.classList.toggle('hidden', !hasPlannedInside);
+        if (hasPlannedInside && li.querySelector('ul')) {
+          li.classList.remove('collapsed');
+        }
+      });
     });
 
     window.addEventListener('hashchange', loadCurrentNode);
