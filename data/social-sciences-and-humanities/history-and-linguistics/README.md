@@ -22,7 +22,7 @@
 
 * [Formal Sciences](/data/formal-sciences/README.md) - Formal grammars, mathematical logic, and quantitative methods in corpus linguistics and cliometrics.
 
-* 🔴 [Psychology and Cognitive Science](/data/social-sciences-and-humanities/psychology-and-cognitive-science/README.md) - Psycholinguistics, language acquisition, memory, and human cognition.
+* [Psychology and Cognitive Science](/data/social-sciences-and-humanities/psychology-and-cognitive-science/README.md) - Psycholinguistics, language acquisition, memory, and human cognition.
 
 ## Search Anchors
 

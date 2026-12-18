@@ -22,7 +22,7 @@
 
 * [Mathematics](/data/formal-sciences/mathematics/README.md) - Fast Fourier Transform (FFT), discrete convolution, and spherical harmonics.
 
-* 🔴 [Psychology and Cognitive Science](/data/social-sciences-and-humanities/psychology-and-cognitive-science/README.md) - Psychoacoustics, auditory localization, and spatial perception.
+* [Psychology and Cognitive Science](/data/social-sciences-and-humanities/psychology-and-cognitive-science/README.md) - Psychoacoustics, auditory localization, and spatial perception.
 
 ## Search Anchors
 
