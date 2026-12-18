@@ -6,13 +6,13 @@
 
 * [Mathematics](mathematics/README.md) - Quantity, structure, space, change, and rigorous deductive proof.
 
-* 🔴 [Logic](logic/README.md) - Formal systems of inference, validity, computability, and predicate calculus.
+* [Logic](logic/README.md) - Formal systems of inference, validity, computability, and predicate calculus.
 
-* 🔴 [Theoretical Computer Science](theoretical-computer-science/README.md) - Algorithms, data structures, computational complexity, and automata theory.
+* [Theoretical Computer Science](theoretical-computer-science/README.md) - Algorithms, data structures, computational complexity, and automata theory.
 
-* 🔴 [Statistics and Probability](statistics-and-probability/README.md) - Uncertainty modeling, stochastic processes, statistical inference, and data analysis.
+* [Statistics and Probability](statistics-and-probability/README.md) - Uncertainty modeling, stochastic processes, statistical inference, and data analysis.
 
-* 🔴 [Systems Theory](systems-theory/README.md) - Complex systems, feedback loops, control theory, and information theory.
+* [Systems Theory](systems-theory/README.md) - Complex systems, feedback loops, control theory, and information theory.
 
 ## Core Concepts
 
@@ -27,3 +27,4 @@
 ## Search Anchors
 
 * [Classification of formal sciences and mathematical logic](?search=Classification+of+formal+sciences+and+mathematical+logic)
+ 

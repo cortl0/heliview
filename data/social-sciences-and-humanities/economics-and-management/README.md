@@ -4,19 +4,21 @@
 
 ## Child Nodes
 
-* None
+* 🔴 [Microeconomics](microeconomics/README.md) - Supply and demand, price formation, consumer choice, production theory, and market structures.
+
+* 🔴 [Macroeconomics](macroeconomics/README.md) - Gross domestic product, inflation, unemployment, business cycles, and fiscal and monetary policy.
+
+* 🔴 [Finance](finance/README.md) - Time value of money, risk and return, asset pricing, corporate finance, and capital markets.
+
+* 🔴 [Management and Organizational Theory](management-and-organization/README.md) - Governance, operations management, supply chains, leadership, and competitive strategy.
 
 ## Core Concepts
 
-* **Microeconomics and Market Mechanisms:** Supply and demand, price formation, consumer choice, production theory, and market structures.
+* **Scarcity and Resource Allocation:** Analyzing how individuals, firms, and societies allocate limited resources under competing needs and incentives.
 
-* **Macroeconomics and Monetary Policy:** Gross domestic product, inflation, unemployment, business cycles, central banking, and fiscal policy.
+* **Market Coordination and Institutions:** Price signals, contracts, property rights, and organizational structures governing exchange and production.
 
-* **Finance and Capital Markets:** Time value of money, risk and return, asset pricing, corporate finance, and financial institutions.
-
-* **Organizational Theory and Strategy:** Governance, operations management, supply chains, leadership, and competitive strategy.
-
-* **Behavioral and Institutional Economics:** Bounded rationality, incentives, property rights, transaction costs, and economic institutions.
+* **Risk, Value, and Strategic Decision-Making:** Evaluating trade-offs over time and under uncertainty across financial and operational systems.
 
 ## Connections
 
@@ -24,7 +26,7 @@
 
 * [Psychology and Cognitive Science](/data/social-sciences-and-humanities/psychology-and-cognitive-science/README.md) - Cognitive biases, heuristics, and human decision-making under uncertainty.
 
-* 🔴 [Statistics and Probability](/data/formal-sciences/statistics-and-probability/README.md) - Econometrics, time-series forecasting, and risk modeling.
+* [Statistics and Probability](/data/formal-sciences/statistics-and-probability/README.md) - Econometrics, time-series forecasting, and risk modeling.
 
 ## Search Anchors
 

@@ -4,19 +4,23 @@
 
 ## Child Nodes
 
-* None
+* 🔴 [Cell Biology and Biochemistry](cell-biology-and-biochemistry/README.md) - Prokaryotic and eukaryotic cells, organelles, cellular respiration, and metabolic pathways.
+
+* 🔴 [Genetics and Molecular Biology](genetics-and-molecular-biology/README.md) - DNA and RNA structure, gene expression, heredity, and molecular regulation.
+
+* 🔴 [Evolution and Taxonomy](evolution-and-taxonomy/README.md) - Natural selection, speciation, phylogenetic trees, and classification of living organisms.
+
+* 🔴 [Anatomy and Physiology](anatomy-and-physiology/README.md) - Structural organization and homeostatic systems of plants, animals, and humans.
+
+* 🔴 [Ecology](ecology/README.md) - Food webs, biogeochemical cycles, population dynamics, biodiversity, and ecosystems.
 
 ## Core Concepts
 
-* **Cell Theory and Biochemistry:** Prokaryotic and eukaryotic cells, organelles, cellular respiration, photosynthesis, and metabolic pathways.
+* **Cellular Organization and Metabolism:** All living organisms are composed of cells that transform energy and matter through biochemical reactions.
 
-* **Genetics and Molecular Biology:** DNA and RNA structure, gene expression, heredity, mutations, and genetic regulation.
+* **Genetic Continuity and Evolution:** Heritable genetic information mutates and adapts across generations via natural selection.
 
-* **Evolution and Taxonomy:** Natural selection, speciation, phylogenetic trees, and classification of living organisms across kingdoms.
-
-* **Anatomy and Physiology:** Structural organization and homeostatic systems of plants, animals, and humans.
-
-* **Ecology and Ecosystems:** Food webs, biogeochemical cycles, population dynamics, biodiversity, and biosphere interactions.
+* **Homeostasis and Ecological Interdependence:** Organisms regulate internal stability while interacting dynamically with other species and their physical environment.
 
 ## Connections
 
@@ -24,7 +28,7 @@
 
 * [Earth and Space Sciences](/data/natural-sciences/earth-and-space-sciences/README.md) - Climate systems, habitats, and planetary cycles shaping ecosystems.
 
-* 🔴 [Statistics and Probability](/data/formal-sciences/statistics-and-probability/README.md) - Biostatistics, population genetics, and ecological modeling.
+* [Statistics and Probability](/data/formal-sciences/statistics-and-probability/README.md) - Biostatistics, population genetics, and ecological modeling.
 
 ## Search Anchors
 

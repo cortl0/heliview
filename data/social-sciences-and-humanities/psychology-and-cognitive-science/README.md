@@ -4,19 +4,21 @@
 
 ## Child Nodes
 
-* None
+* 🔴 [Cognitive Psychology](cognitive-psychology/README.md) - Sensation, perception, attention, memory, language processing, and decision-making.
+
+* 🔴 [Developmental and Social Psychology](developmental-and-social-psychology/README.md) - Lifespan cognitive and emotional development, personality, and group dynamics.
+
+* 🔴 [Clinical and Behavioral Psychology](clinical-and-behavioral-psychology/README.md) - Conditioning, behavioral modification, psychopathology, and mental health interventions.
+
+* 🔴 [Cognitive Neuroscience](cognitive-neuroscience/README.md) - Neural correlates of cognition, brain-behavior relationships, and neuropsychology.
 
 ## Core Concepts
 
-* **Sensation, Perception, and Attention:** Sensory transduction, visual and auditory processing, selective attention, and perceptual organization.
+* **Information Processing in the Mind:** Modeling how biological and cognitive systems perceive, represent, store, and transform information.
 
-* **Memory, Learning, and Consciousness:** Working and long-term memory, conditioning, skill acquisition, and cognitive architectures.
+* **Behavior, Learning, and Adaptation:** Explaining individual and social actions through reinforcement, developmental stages, and environmental context.
 
-* **Judgment, Reasoning, and Decision-Making:** Problem solving, heuristics, cognitive biases, and rational choice models.
-
-* **Developmental, Social, and Clinical Psychology:** Lifespan cognitive development, group dynamics, personality, and mental health.
-
-* **Cognitive Neuroscience and Psycholinguistics:** Neural correlates of cognition, brain-behavior relationships, and language comprehension and production.
+* **Biological and Subjective Foundations:** Bridging neural mechanisms with conscious experience, emotion, and human reasoning.
 
 ## Connections
 
@@ -24,7 +26,7 @@
 
 * [History and Linguistics](/data/social-sciences-and-humanities/history-and-linguistics/README.md) - Language structure, semantics, and cultural context of cognition.
 
-* 🔴 [Statistics and Probability](/data/formal-sciences/statistics-and-probability/README.md) - Experimental design, psychometrics, and behavioral data analysis.
+* [Statistics and Probability](/data/formal-sciences/statistics-and-probability/README.md) - Experimental design, psychometrics, and behavioral data analysis.
 
 ## Search Anchors
 
