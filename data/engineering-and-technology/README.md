@@ -6,13 +6,15 @@
 
 * [Computing](computing/README.md) - Computer architecture, software engineering, programming languages, and interactive systems.
 
-* 🔴 [Mechanical and Aerospace Engineering](mechanical-and-aerospace/README.md) - Mechanics, thermodynamics, robotics, and propulsion systems.
+* [Mechanical and Aerospace Engineering](mechanical-and-aerospace/README.md) - Machine design, propulsion systems, robotics, fluid machinery, and thermal power systems.
 
-* 🔴 [Electrical and Electronic Engineering](electrical-and-electronic/README.md) - Circuits, power systems, semiconductors, and signal processing.
+* [Electrical and Electronic Engineering](electrical-and-electronic/README.md) - Circuits, power grids, semiconductor devices, telecommunications, and signal processing.
 
-* 🔴 [Civil and Architectural Engineering](civil-and-architectural/README.md) - Infrastructure, structural design, urban systems, and construction.
+* [Civil and Architectural Engineering](civil-and-architectural/README.md) - Infrastructure, structural design, urban systems, and construction.
 
-* 🔴 [Chemical and Materials Engineering](chemical-and-materials/README.md) - Industrial processes, metallurgy, polymers, and nanotechnology.
+* [Chemical and Materials Engineering](chemical-and-materials/README.md) - Industrial process plants, metallurgy, polymers, composites, and nanotechnology.
+
+* [Biomedical and Bioengineering](biomedical-and-bioengineering/README.md) - Medical devices, prosthetics, tissue engineering, and biological systems technology.
 
 ## Core Concepts
 
