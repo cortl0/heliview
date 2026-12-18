@@ -4,7 +4,7 @@
 
 ## Child Nodes
 
-* 🔴 [Algorithms and Data Structures](algorithms-and-data-structures/README.md) - Asymptotic analysis, sorting, graph algorithms, dynamic programming, and abstract data types.
+* [Algorithms and Data Structures](algorithms-and-data-structures/README.md) - Asymptotic analysis, sorting, graph algorithms, dynamic programming, and abstract data types.
 
 * 🔴 [Computational Complexity](computational-complexity/README.md) - Time and space complexity classes, P versus NP, NP-completeness, and reductions.
 
