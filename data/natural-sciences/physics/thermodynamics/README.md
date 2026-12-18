@@ -24,7 +24,7 @@
 
 ## Connections
 
-* [Mathematics](/data/formal-sciences/mathematics/README.md) - Partial derivatives, exact differentials, and probability theory.
+* [Calculus and Analysis](/data/formal-sciences/mathematics/calculus-and-analysis/README.md) - Partial derivatives, exact differentials, and multivariable calculus.
 
 ## Search Anchors
 

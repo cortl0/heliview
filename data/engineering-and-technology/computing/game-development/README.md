@@ -20,7 +20,7 @@
 
 * [Spatial Audio and HRTF](/data/engineering-and-technology/computing/spatial-audio-and-hrtf/README.md) - 3D positional audio rendering and binaural immersion in interactive worlds.
 
-* [Mathematics](/data/formal-sciences/mathematics/README.md) - Linear algebra (vectors, matrices, quaternions) and discrete mathematics.
+* [Discrete Mathematics](/data/formal-sciences/mathematics/discrete-mathematics/README.md) - Graph theory, combinatorics, set theory, and recurrence relations.
 
 * [Physics](/data/natural-sciences/physics/README.md) - Classical mechanics, kinematics, and rigid-body dynamics for physical simulation.
 

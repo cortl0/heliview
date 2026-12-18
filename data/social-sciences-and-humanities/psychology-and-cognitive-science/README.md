@@ -4,13 +4,13 @@
 
 ## Child Nodes
 
-* 🔴 [Cognitive Psychology](cognitive-psychology/README.md) - Sensation, perception, attention, memory, language processing, and decision-making.
+* [Cognitive Psychology](cognitive-psychology/README.md) - Sensation, perception, attention, memory, language processing, and decision-making.
 
-* 🔴 [Developmental and Social Psychology](developmental-and-social-psychology/README.md) - Lifespan cognitive and emotional development, personality, and group dynamics.
+* [Developmental and Social Psychology](developmental-and-social-psychology/README.md) - Lifespan cognitive and emotional development, personality, and group dynamics.
 
-* 🔴 [Clinical and Behavioral Psychology](clinical-and-behavioral-psychology/README.md) - Conditioning, behavioral modification, psychopathology, and mental health interventions.
+* [Clinical and Behavioral Psychology](clinical-and-behavioral-psychology/README.md) - Conditioning, behavioral modification, psychopathology, and mental health interventions.
 
-* 🔴 [Cognitive Neuroscience](cognitive-neuroscience/README.md) - Neural correlates of cognition, brain-behavior relationships, and neuropsychology.
+* [Cognitive Neuroscience](cognitive-neuroscience/README.md) - Neural correlates of cognition, brain-behavior relationships, and neuropsychology.
 
 ## Core Concepts
 

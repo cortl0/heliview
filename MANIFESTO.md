@@ -24,7 +24,7 @@ This document defines the architectural laws, structural topology, and evolution
 
 * **2.1. Relative Hierarchy & Root-Anchored Connections:** Every non-root node uses relative paths (`../README.md` and `child-node/README.md`) for vertical parent/child navigation, while horizontal `Connections` use graph-root paths (`/data/.../README.md`).
 
-* **2.2. Connection Hygiene Law (Strict):** To prevent cross-domain noise, `Connections` are strictly limited to up to 7 items per node and obey two mandatory rules: **Asymmetry** (applied domains point to foundational prerequisites, never vice versa) and **Abstraction Climbing** (when linked to three or more children of a single branch, link to their common parent instead).
+* **2.2. Connection Hygiene Law (Strict):** To prevent cross-domain noise, `Connections` are strictly limited to up to 7 items per node and obey two mandatory rules: **Asymmetry** (applied domains point to foundational prerequisites, never vice versa) and **Abstraction Climbing** (when linked to two or more children of a single branch, link to their common parent instead).
 
 * **2.3. Search Anchor Structure (Recommended):** To avoid redundant queries across skill levels, nodes should strongly aim for 3 to 5 orthogonal search anchors covering three distinct roles: **Taxonomy & Overview** (domain map), **Foundations & Learning Path** (universal entry), and **Reference & Standards** (formal specifications).
 

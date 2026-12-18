@@ -18,7 +18,7 @@
 
 * [Game Development](/data/engineering-and-technology/computing/game-development/README.md) - Technical engineering, engines, and real-time software architecture.
 
-* [Psychology and Cognitive Science](/data/social-sciences-and-humanities/psychology-and-cognitive-science/README.md) - Perception, motivation, and human-computer interaction.
+* [Cognitive Psychology](/data/social-sciences-and-humanities/psychology-and-cognitive-science/cognitive-psychology/README.md) - Perception, attention, cognitive load, and player motivation.
 
 ## Search Anchors
 
