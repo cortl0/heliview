@@ -22,7 +22,7 @@
 
 ## Connections
 
-* 🔴 [Computer Architecture](/data/engineering-and-technology/computing/computer-architecture/README.md) - Instruction sets and memory models targeted by compilers and runtimes.
+* 🔴 [Computer Architecture](/data/engineering-and-technology/computing/hardware/computer-architecture/README.md) - Instruction sets and memory models targeted by compilers and runtimes
 
 ## Search Anchors
 
