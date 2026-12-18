@@ -4,15 +4,15 @@
 
 ## Child Nodes
 
-* 🔴 [Algebra and Number Theory](algebra-and-number-theory/README.md) - Equations, algebraic structures (groups, rings, fields), polynomials, and properties of integers.
+* [Algebra and Number Theory](algebra-and-number-theory/README.md) - Equations, algebraic structures (groups, rings, fields), polynomials, and properties of integers.
 
-* 🔴 [Linear Algebra](linear-algebra/README.md) - Vector spaces, matrices, linear transformations, eigenvalues, and tensor operations.
+* [Linear Algebra](linear-algebra/README.md) - Vector spaces, matrices, linear transformations, eigenvalues, and tensor operations.
 
-* 🔴 [Calculus and Analysis](calculus-and-analysis/README.md) - Limits, differentiation, integration, differential equations, and continuous change.
+* [Calculus and Analysis](calculus-and-analysis/README.md) - Limits, differentiation, integration, differential equations, and continuous change.
 
-* 🔴 [Geometry and Topology](geometry-and-topology/README.md) - Spatial properties, manifolds, metric spaces, and invariants under continuous deformation.
+* [Geometry and Topology](geometry-and-topology/README.md) - Spatial properties, manifolds, metric spaces, and invariants under continuous deformation.
 
-* 🔴 [Discrete Mathematics](discrete-mathematics/README.md) - Graph theory, combinatorics, set theory, and finite structures foundational to computation.
+* [Discrete Mathematics](discrete-mathematics/README.md) - Graph theory, combinatorics, set theory, and finite structures foundational to computation.
 
 ## Core Concepts
 
