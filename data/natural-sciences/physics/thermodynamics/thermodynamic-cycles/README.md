@@ -6,13 +6,13 @@
 
 * [Carnot Cycle](carnot-cycle/README.md) - Idealized reversible cycle establishing the theoretical upper limit of thermal efficiency between two heat reservoirs.
 
-* 🔴 [Rankine Cycle](rankine-cycle/README.md) - Vapor power cycle using phase change of a working fluid, foundational to steam turbines and thermal power plants.
+* [Rankine Cycle](rankine-cycle/README.md) - Vapor power cycle using phase change of a working fluid, foundational to steam turbines and thermal power plants.
 
-* 🔴 [Brayton Cycle](brayton-cycle/README.md) - Constant-pressure gas power cycle governing gas turbines and jet propulsion engines.
+* [Brayton Cycle](brayton-cycle/README.md) - Constant-pressure gas power cycle governing gas turbines and jet propulsion engines.
 
-* 🔴 [Otto and Diesel Cycles](otto-and-diesel-cycles/README.md) - Air-standard internal combustion cycles modeling spark-ignition and compression-ignition reciprocating engines.
+* [Otto and Diesel Cycles](otto-and-diesel-cycles/README.md) - Air-standard internal combustion cycles modeling spark-ignition and compression-ignition reciprocating engines.
 
-* 🔴 [Reversed Cycles (Refrigeration and Heat Pumps)](reversed-cycles/README.md) - Vapor-compression and gas refrigeration cycles transferring heat from cold to hot reservoirs via external work.
+* [Reversed Cycles (Refrigeration and Heat Pumps)](reversed-cycles/README.md) - Vapor-compression and gas refrigeration cycles transferring heat from cold to hot reservoirs via external work.
 
 ## Core Concepts
 
