@@ -34,13 +34,23 @@ jobs:
           diff_cmd = ["git", "diff", "--name-only", f"origin/{base}...HEAD"] if base else ["git", "diff", "--name-only", "HEAD~1", "HEAD"]
           res = subprocess.run(diff_cmd, capture_output=True, text=True)
 
+          non_data = []
           if res.returncode == 0:
               for path in res.stdout.strip().splitlines():
                   if not path:
                       continue
                   is_graph_data = path.startswith("data/") and path.endswith("/README.md")
                   if not is_graph_data:
+                      non_data.append(path)
                       print(f"::warning file={path}::⚠️ Non-data file modified: {path}. Requires infrastructure review.")
+
+          summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
+          if summary_path and non_data:
+              with open(summary_path, "a", encoding="utf-8") as f:
+                  f.write("### ⚠️ Infrastructure Review Required\n\n")
+                  f.write("The following non-data files were modified in this change:\n\n")
+                  for p in non_data:
+                      f.write(f"- `{p}`\n")
           '
 
       - name: Check Heliview graph rules
