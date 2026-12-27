@@ -4,7 +4,15 @@
 
 ## Child Nodes
 
-* None
+* [General and Inorganic Chemistry](general-and-inorganic-chemistry/README.md) - Atomic structure, periodic law, chemical bonding, stoichiometry, and inorganic compounds.
+
+* [Physical Chemistry](physical-chemistry/README.md) - Chemical thermodynamics, reaction kinetics, quantum chemistry, and electrochemistry.
+
+* [Organic Chemistry](organic-chemistry/README.md) - Carbon-based molecules, functional groups, reaction mechanisms, stereochemistry, and synthesis.
+
+* [Analytical Chemistry](analytical-chemistry/README.md) - Qualitative and quantitative composition analysis, spectroscopy, and chromatography.
+
+* [Biochemistry](biochemistry/README.md) - Biomolecules, enzyme catalysis, metabolic pathways, and molecular basis of life.
 
 ## Core Concepts
 
@@ -14,15 +22,11 @@
 
 * **Stoichiometry and Chemical Reactions:** Conservation of mass, reaction types, chemical equilibrium, and acid-base and redox processes.
 
-* **Thermochemistry and Kinetics:** Enthalpy, entropy, Gibbs free energy, reaction rates, and catalysis.
-
-* **Organic, Inorganic, and Analytical Chemistry:** Carbon-based compounds, coordination complexes, and qualitative and quantitative composition analysis.
-
 ## Connections
 
 * [Physics](/data/natural-sciences/physics/README.md) - Quantum mechanics, atomic orbitals, and thermodynamics governing chemical behavior.
 
-* [Mathematics](/data/formal-sciences/mathematics/README.md) - Stoichiometric ratios, differential rate equations, and statistical mechanics.
+* [Mathematics](/data/formal-sciences/mathematics/README.md) - Stoichiometric ratios, differential rate equations, and symmetry groups.
 
 ## Search Anchors
 
