@@ -20,9 +20,9 @@
 
 * [Mathematics](/data/formal-sciences/mathematics/README.md) - Generic algebraic concepts, type theory, and numerical algorithms.
 
-* 🔴 [Computer Architecture](/data/engineering-and-technology/computing/hardware/computer-architecture/README.md) - CPU caches, pointers, virtual memory, and stack versus heap allocation.
+* [Computer Architecture](/data/engineering-and-technology/computing/hardware/computer-architecture/README.md) - CPU caches, pointers, virtual memory, and stack versus heap allocation.
 
-* 🔴 [Operating Systems](/data/engineering-and-technology/computing/software/operating-systems/README.md) - Threads, synchronization primitives, system calls, and memory mapping.
+* [Operating Systems](/data/engineering-and-technology/computing/software/operating-systems/README.md) - Threads, synchronization primitives, system calls, and memory mapping.
 
 ## Search Anchors
 
