@@ -4,13 +4,13 @@
 
 ## Child Nodes
 
-* 🔴 [Elementary and Polynomial Algebra](elementary-and-polynomial-algebra/README.md) - Equations, inequalities, polynomial factorization, and Galois theory.
+* [Elementary and Polynomial Algebra](elementary-and-polynomial-algebra/README.md) - Equations, inequalities, polynomial factorization, and Galois theory.
 
-* 🔴 [Abstract Algebra](abstract-algebra/README.md) - Groups, rings, fields, modules, homomorphisms, and symmetry structures.
+* [Abstract Algebra](abstract-algebra/README.md) - Groups, rings, fields, modules, homomorphisms, and symmetry structures.
 
-* 🔴 [Number Theory](number-theory/README.md) - Prime numbers, modular arithmetic, Diophantine equations, and analytic number theory.
+* [Number Theory](number-theory/README.md) - Prime numbers, modular arithmetic, Diophantine equations, and analytic number theory.
 
-* 🔴 [Algebraic Geometry](algebraic-geometry/README.md) - Algebraic varieties, schemes, ideals, and elliptic curves.
+* [Algebraic Geometry](algebraic-geometry/README.md) - Algebraic varieties, schemes, ideals, and elliptic curves.
 
 ## Core Concepts
 
