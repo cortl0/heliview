@@ -22,7 +22,7 @@
 
 * [Rankine Cycle](/data/natural-sciences/physics/thermodynamics/thermodynamic-cycles/rankine-cycle/README.md) - Bottoming steam cycle paired with Brayton gas turbines in combined-cycle power plants.
 
-* [Mechanical and Aerospace Engineering](/data/engineering-and-technology/mechanical-and-aerospace/README.md) - Gas turbine engines, axial compressors, combustors, and aerospace propulsion.
+* [Mechanical and Aerospace Engineering](/data/engineering-and-technology/physical-and-biological-systems/mechanical-and-aerospace/README.md) - Gas turbine engines, axial compressors, combustors, and aerospace propulsion.
 
 ## Search Anchors
 

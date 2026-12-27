@@ -1,6 +1,6 @@
 # Biomedical and Bioengineering
 
-↑ [Engineering and Technology](../README.md)
+↑ [Physical and Biological Systems Engineering](../README.md)
 
 ## Child Nodes
 

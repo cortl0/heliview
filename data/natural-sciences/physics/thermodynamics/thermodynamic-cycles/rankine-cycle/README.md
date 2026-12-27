@@ -22,7 +22,7 @@
 
 * 🔴 [Thermodynamic Potentials and Phase Transitions](/data/natural-sciences/physics/thermodynamics/potentials-and-phase-transitions/README.md) - Saturation domes, enthalpy, entropy, and liquid-vapor phase equilibria.
 
-* [Mechanical and Aerospace Engineering](/data/engineering-and-technology/mechanical-and-aerospace/README.md) - Steam turbines, boilers, condensers, and thermal power plant engineering.
+* [Mechanical and Aerospace Engineering](/data/engineering-and-technology/physical-and-biological-systems/mechanical-and-aerospace/README.md) - Steam turbines, boilers, condensers, and thermal power plant engineering.
 
 ## Search Anchors
 

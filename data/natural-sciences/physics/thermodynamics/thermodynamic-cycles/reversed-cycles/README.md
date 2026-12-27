@@ -22,7 +22,7 @@
 
 * [Rankine Cycle](/data/natural-sciences/physics/thermodynamics/thermodynamic-cycles/rankine-cycle/README.md) - Phase-change working fluid loop operating in reverse direction with a throttling valve.
 
-* [Mechanical and Aerospace Engineering](/data/engineering-and-technology/mechanical-and-aerospace/README.md) - HVAC systems, industrial chillers, heat pumps, and cryogenic engineering.
+* [Mechanical and Aerospace Engineering](/data/engineering-and-technology/physical-and-biological-systems/mechanical-and-aerospace/README.md) - HVAC systems, industrial chillers, heat pumps, and cryogenic engineering.
 
 ## Search Anchors
 

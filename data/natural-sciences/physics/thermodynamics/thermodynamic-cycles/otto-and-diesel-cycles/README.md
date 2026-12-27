@@ -22,7 +22,7 @@
 
 * 🔴 [Laws of Thermodynamics](/data/natural-sciences/physics/thermodynamics/laws-of-thermodynamics/README.md) - First law energy balance and ideal gas polytropic/isentropic relations.
 
-* [Mechanical and Aerospace Engineering](/data/engineering-and-technology/mechanical-and-aerospace/README.md) - Reciprocating piston engines, crankshaft kinematics, and engine thermodynamics.
+* [Mechanical and Aerospace Engineering](/data/engineering-and-technology/physical-and-biological-systems/mechanical-and-aerospace/README.md) - Reciprocating piston engines, crankshaft kinematics, and engine thermodynamics.
 
 ## Search Anchors
 

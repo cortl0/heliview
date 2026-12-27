@@ -4,19 +4,21 @@
 
 ## Child Nodes
 
-* None
+* [Chemical Reaction and Process Engineering](chemical-reaction-and-process-engineering/README.md) - Industrial reactor design, catalysis, process flowsheeting, and chemical plant safety.
+
+* [Transport Phenomena and Unit Operations](transport-phenomena-and-unit-operations/README.md) - Heat, mass, and momentum transfer in distillation, filtration, and separation processes.
+
+* [Metallurgy and Ceramics](metallurgy-and-ceramics/README.md) - Crystal structures, phase diagrams, heat treatment, alloys, and high-temperature refractory materials.
+
+* [Polymers and Composites](polymers-and-composites/README.md) - Macromolecular synthesis, plastics processing, elastomers, and fiber-reinforced composites.
+
+* [Nanomaterials and Electronic Materials](nanomaterials-and-electronic-materials/README.md) - Semiconductors, thin films, dielectrics, magnetic materials, and nanoscale fabrication.
 
 ## Core Concepts
 
-* **Chemical Reaction Engineering:** Reactor design, reaction kinetics, industrial catalysis, and process scale-up.
+* **Matter Transformation and Scale-Up:** Converting raw feedstocks into valuable chemical products and engineered materials safely and economically at industrial scale.
 
-* **Transport Phenomena and Unit Operations:** Heat, mass, and momentum transfer in distillation, filtration, absorption, and separation processes.
-
-* **Process Control and Plant Design:** Flowsheeting, process thermodynamics, safety engineering, and industrial automation.
-
-* **Metallurgy and Ceramics:** Crystal structures, phase diagrams, heat treatment, alloys, and high-temperature refractory materials.
-
-* **Polymers, Composites, and Nanomaterials:** Macromolecular synthesis, fiber-reinforced composites, thin films, and nanoscale fabrication.
+* **Structure-Property-Processing Relationships:** Controlling atomic bonding, microstructure, and synthesis routes to tailor mechanical, thermal, and electronic material properties.
 
 ## Connections
 
