@@ -6,13 +6,13 @@
 
 * [Algorithms and Data Structures](algorithms-and-data-structures/README.md) - Asymptotic analysis, sorting, graph algorithms, dynamic programming, and abstract data types.
 
-* 🔴 [Computational Complexity](computational-complexity/README.md) - Time and space complexity classes, P versus NP, NP-completeness, and reductions.
+* [Computational Complexity](computational-complexity/README.md) - Time and space complexity classes, P versus NP, NP-completeness, and reductions.
 
-* 🔴 [Automata and Formal Languages](automata-and-formal-languages/README.md) - Finite automata, regular expressions, context-free grammars, and Turing machines.
+* [Automata and Formal Languages](automata-and-formal-languages/README.md) - Finite automata, regular expressions, context-free grammars, and Turing machines.
 
-* 🔴 [Programming Language Theory](programming-language-theory/README.md) - Lambda calculus, type systems, formal semantics, and program verification.
+* [Programming Language Theory](programming-language-theory/README.md) - Lambda calculus, type systems, formal semantics, and program verification.
 
-* 🔴 [Cryptography and Coding Theory](cryptography-and-coding-theory/README.md) - Computational hardness assumptions, zero-knowledge proofs, and error-correcting codes.
+* [Cryptography and Coding Theory](cryptography-and-coding-theory/README.md) - Computational hardness assumptions, zero-knowledge proofs, and error-correcting codes.
 
 ## Core Concepts
 
