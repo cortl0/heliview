@@ -4,13 +4,13 @@
 
 ## Child Nodes
 
-* 🔴 [Propositional and Predicate Logic](propositional-and-predicate-logic/README.md) - Classical syntax, truth tables, quantifiers, first-order and higher-order logic.
+* [Propositional and Predicate Logic](propositional-and-predicate-logic/README.md) - Classical syntax, truth tables, quantifiers, first-order and higher-order logic.
 
-* 🔴 [Proof and Model Theory](proof-and-model-theory/README.md) - Deductive systems, soundness, completeness, formal semantics, and satisfiability.
+* [Proof and Model Theory](proof-and-model-theory/README.md) - Deductive systems, soundness, completeness, formal semantics, and satisfiability.
 
-* 🔴 [Computability and Incompleteness](computability-and-incompleteness/README.md) - Recursive functions, decidability, Church-Turing thesis, and Godel's theorems.
+* [Computability and Incompleteness](computability-and-incompleteness/README.md) - Recursive functions, decidability, Church-Turing thesis, and Godel's theorems.
 
-* 🔴 [Non-Classical Logics](non-classical-logics/README.md) - Modal, temporal, intuitionistic, and fuzzy logics modeling necessity and constructive reasoning.
+* [Non-Classical Logics](non-classical-logics/README.md) - Modal, temporal, intuitionistic, and fuzzy logics modeling necessity and constructive reasoning.
 
 ## Core Concepts
 
