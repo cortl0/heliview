@@ -4,15 +4,15 @@
 
 ## Child Nodes
 
-* 🔴 [Classical Mechanics](classical-mechanics/README.md) - Kinematics, Newtonian dynamics, conservation laws, and rigid-body motion.
+* [Classical Mechanics](classical-mechanics/README.md) - Kinematics, Newtonian dynamics, conservation laws, and rigid-body motion.
 
 * [Thermodynamics and Statistical Mechanics](thermodynamics/README.md) - Heat, work, entropy, thermodynamic laws, and statistical ensembles.
 
-* 🔴 [Electromagnetism and Optics](electromagnetism-and-optics/README.md) - Electric and magnetic fields, Maxwell's equations, waves, and optics.
+* [Electromagnetism and Optics](electromagnetism-and-optics/README.md) - Electric and magnetic fields, Maxwell's equations, waves, and optics.
 
-* 🔴 [Relativity and Gravitation](relativity-and-gravitation/README.md) - Special relativity, spacetime geometry, and general relativity.
+* [Relativity and Gravitation](relativity-and-gravitation/README.md) - Special relativity, spacetime geometry, and general relativity.
 
-* 🔴 [Quantum Mechanics](quantum-mechanics/README.md) - Wave-particle duality, quantum states, uncertainty principle, and subatomic systems.
+* [Quantum Mechanics](quantum-mechanics/README.md) - Wave-particle duality, quantum states, uncertainty principle, and subatomic systems.
 
 ## Core Concepts
 
