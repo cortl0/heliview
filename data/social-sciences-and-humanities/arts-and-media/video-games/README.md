@@ -20,6 +20,12 @@
 
 * [Cognitive Psychology](/data/social-sciences-and-humanities/psychology-and-cognitive-science/cognitive-psychology/README.md) - Perception, attention, cognitive load, and player motivation.
 
+* [Literature and Narrative](/data/social-sciences-and-humanities/arts-and-media/literature-and-narrative/README.md) - Interactive storytelling, worldbuilding, character arcs, and branching dialogue.
+
+* [Visual Arts and Design](/data/social-sciences-and-humanities/arts-and-media/visual-arts-and-design/README.md) - Concept art, environmental visual storytelling, color scripting, and diegetic UI.
+
+* [Music and Sound](/data/social-sciences-and-humanities/arts-and-media/music-and-sound/README.md) - Adaptive musical scores, foley audio cues, and immersive soundscapes.
+
 ## Search Anchors
 
 * [Game design theory and mechanics dynamics aesthetics framework](?search=Game+design+theory+and+mechanics+dynamics+aesthetics+framework)
