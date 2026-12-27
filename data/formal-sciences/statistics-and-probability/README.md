@@ -4,13 +4,13 @@
 
 ## Child Nodes
 
-* 🔴 [Probability Theory](probability-theory/README.md) - Sample spaces, random variables, probability distributions, expectation, and limit theorems.
+* [Probability Theory](probability-theory/README.md) - Sample spaces, random variables, probability distributions, expectation, and limit theorems.
 
-* 🔴 [Statistical Inference](statistical-inference/README.md) - Estimation, hypothesis testing, p-values, regression, and experimental design.
+* [Statistical Inference](statistical-inference/README.md) - Estimation, hypothesis testing, p-values, regression, and experimental design.
 
-* 🔴 [Bayesian Statistics](bayesian-statistics/README.md) - Prior and posterior distributions, Bayes' theorem, and Markov chain Monte Carlo (MCMC) methods.
+* [Bayesian Statistics](bayesian-statistics/README.md) - Prior and posterior distributions, Bayes' theorem, and Markov chain Monte Carlo (MCMC) methods.
 
-* 🔴 [Stochastic Processes](stochastic-processes/README.md) - Markov chains, Poisson processes, Brownian motion, and time-series analysis.
+* [Stochastic Processes](stochastic-processes/README.md) - Markov chains, Poisson processes, Brownian motion, and time-series analysis.
 
 ## Core Concepts
 
