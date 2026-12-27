@@ -4,25 +4,25 @@
 
 ## Child Nodes
 
-* None
+* [Jurisprudence and Legal Theory](jurisprudence-and-legal-theory/README.md) - Philosophy of law, sources of law, civil and common law traditions, and legal reasoning.
+
+* [Constitutional and Public Law](constitutional-and-public-law/README.md) - Constitutional design, separation of powers, administrative law, and criminal justice.
+
+* [Private and Commercial Law](private-and-commercial-law/README.md) - Contracts, property rights, torts, corporate entities, and intellectual property.
+
+* [Political Science and International Relations](political-science-and-international-relations/README.md) - Political theory, state institutions, public policy, diplomacy, and international law.
 
 ## Core Concepts
 
-* **Jurisprudence and Legal Systems:** Sources of law, constitutionalism, civil and common law traditions, rule of law, and legal interpretation.
+* **Normative Order and Governance:** Formal rules, institutions, and coercive authority structuring social cooperation and resolving disputes.
 
-* **Public and Private Law:** Constitutional, administrative, and criminal law contrasted with contracts, property, torts, and commercial law.
-
-* **Political Theory and State Institutions:** Sovereignty, separation of powers, democracy, electoral systems, and political ideologies.
-
-* **Public Policy and Governance:** Legislative processes, public administration, regulation, and institutional accountability.
-
-* **International Relations and International Law:** Diplomacy, treaties, international organizations, security studies, and global governance.
+* **Rights, Obligations, and Accountability:** Balancing state sovereignty and public regulation against individual liberties and private legal autonomy.
 
 ## Connections
 
 * [History and Linguistics](/data/social-sciences-and-humanities/history-and-linguistics/README.md) - Historical evolution of states, legal codes, and legal-political discourse.
 
-* [Economics and Management](/data/social-sciences-and-humanities/economics-and-management/README.md) - Political economy, regulatory frameworks, and property law.
+* [Psychology and Cognitive Science](/data/social-sciences-and-humanities/psychology-and-cognitive-science/README.md) - Social norms, moral reasoning, group authority, and behavioral compliance.
 
 ## Search Anchors
 
