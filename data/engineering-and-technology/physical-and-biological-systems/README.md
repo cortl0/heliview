@@ -8,11 +8,11 @@
 
 * [Civil and Architectural Engineering](civil-and-architectural/README.md) - Infrastructure, structural design, urban systems, and construction.
 
-* 🔴 [Industrial and Manufacturing Engineering](industrial-and-manufacturing/README.md) - Production systems, operations optimization, supply chains, ergonomics, and quality control.
+* [Industrial and Manufacturing Engineering](industrial-and-manufacturing/README.md) - Production systems, operations optimization, supply chains, ergonomics, and quality control.
 
 * [Biomedical and Bioengineering](biomedical-and-bioengineering/README.md) - Medical devices, prosthetics, tissue engineering, and biological systems technology.
 
-* 🔴 [Agricultural and Environmental Engineering](agricultural-and-environmental/README.md) - Agricultural machinery, irrigation, soil conservation, waste management, and ecological restoration.
+* [Agricultural and Environmental Engineering](agricultural-and-environmental/README.md) - Agricultural machinery, irrigation, soil conservation, waste management, and ecological restoration.
 
 ## Core Concepts
 
