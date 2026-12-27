@@ -4,15 +4,15 @@
 
 ## Child Nodes
 
-* 🔴 [Laws of Thermodynamics](laws-of-thermodynamics/README.md) - Zeroth, first, second, and third laws governing temperature, energy conservation, entropy, and absolute zero.
+* [Laws of Thermodynamics](laws-of-thermodynamics/README.md) - Zeroth, first, second, and third laws governing temperature, energy conservation, entropy, and absolute zero.
 
-* 🔴 [Thermodynamic Potentials and Phase Transitions](potentials-and-phase-transitions/README.md) - Internal energy, enthalpy, Helmholtz and Gibbs free energies, equations of state, and phase equilibria.
+* [Thermodynamic Potentials and Phase Transitions](potentials-and-phase-transitions/README.md) - Internal energy, enthalpy, Helmholtz and Gibbs free energies, equations of state, and phase equilibria.
 
 * [Thermodynamic Cycles](thermodynamic-cycles/README.md) - Closed sequences of thermodynamic processes converting heat into mechanical work or driving heat transfer.
 
-* 🔴 [Heat Transfer](heat-transfer/README.md) - Conduction, convection, and thermal radiation transport mechanisms.
+* [Heat Transfer](heat-transfer/README.md) - Conduction, convection, and thermal radiation transport mechanisms.
 
-* 🔴 [Statistical Mechanics](statistical-mechanics/README.md) - Microscopic derivation of macroscopic thermodynamic properties via probability distributions and partition functions.
+* [Statistical Mechanics](statistical-mechanics/README.md) - Microscopic derivation of macroscopic thermodynamic properties via probability distributions and partition functions.
 
 ## Core Concepts
 
