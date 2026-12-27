@@ -4,13 +4,13 @@
 
 ## Child Nodes
 
-* 🔴 [Control Theory and Cybernetics](control-theory/README.md) - Feedback loops, system stability, observability, controllability, and optimal control.
+* [Control Theory and Cybernetics](control-theory/README.md) - Feedback loops, system stability, observability, controllability, and optimal control.
 
-* 🔴 [Information Theory](information-theory/README.md) - Shannon entropy, mutual information, channel capacity, source coding, and noise limits.
+* [Information Theory](information-theory/README.md) - Shannon entropy, mutual information, channel capacity, source coding, and noise limits.
 
-* 🔴 [Complex Systems](complex-systems/README.md) - Nonlinear dynamics, emergence, self-organization, network topology, and phase transitions.
+* [Complex Systems](complex-systems/README.md) - Nonlinear dynamics, emergence, self-organization, network topology, and phase transitions.
 
-* 🔴 [Operations Research and Game Theory](operations-research-and-game-theory/README.md) - Mathematical optimization, queuing theory, decision analysis, and strategic equilibria.
+* [Operations Research and Game Theory](operations-research-and-game-theory/README.md) - Mathematical optimization, queuing theory, decision analysis, and strategic equilibria.
 
 ## Core Concepts
 
