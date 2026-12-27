@@ -4,27 +4,29 @@
 
 ## Child Nodes
 
-* None
+* [Circuit Theory and Analog Electronics](circuit-theory-and-analog-electronics/README.md) - Network analysis, passive and active components, operational amplifiers, and analog filter design.
+
+* [Digital Electronics and Microelectronics](digital-electronics-and-microelectronics/README.md) - Boolean logic circuits, semiconductor devices, CMOS fabrication, and integrated circuit design.
+
+* [Electric Power and Energy Systems](electric-power-and-energy-systems/README.md) - Power generation, transformers, transmission grids, electric machines, and power electronics.
+
+* [Signal Processing and Control Systems](signal-processing-and-control-systems/README.md) - Sampling theory, Fourier and Laplace transforms, digital filtering, and feedback stability.
+
+* [Telecommunications and RF Engineering](telecommunications-and-rf-engineering/README.md) - Modulation, antennas, wave propagation, wireless networks, and optical fiber communications.
 
 ## Core Concepts
 
-* **Circuit Theory and Analog Electronics:** Voltage, current, passive and active components, operational amplifiers, and analog filter design.
+* **Electromagnetic Energy and Information:** Harnessing electric charges, currents, and electromagnetic waves for power conversion and signal transmission.
 
-* **Digital Electronics and Microelectronics:** Logic gates, integrated circuits, semiconductor physics, CMOS fabrication, and embedded hardware.
-
-* **Electric Power and Energy Systems:** Power generation, transformers, high-voltage transmission grids, electric motors, and power electronics.
-
-* **Signal Processing and Control Systems:** Sampling theory, Fourier and Laplace transforms, digital filtering, and feedback stability.
-
-* **Telecommunications and RF Engineering:** Modulation, antennas, wave propagation, wireless networks, and optical fiber communications.
+* **Lumped vs. Distributed Modeling:** Approximating circuits via Kirchhoff's laws at low frequencies and transitioning to Maxwell's wave equations at radio and optical frequencies.
 
 ## Connections
 
 * [Physics](/data/natural-sciences/physics/README.md) - Electromagnetism, Maxwell's equations, and solid-state quantum physics.
 
-* [Mathematics](/data/formal-sciences/mathematics/README.md) - Complex analysis, differential equations, and linear algebra for signal transforms.
+* [Nanomaterials and Electronic Materials](/data/engineering-and-technology/chemical-and-materials/nanomaterials-and-electronic-materials/README.md) - Silicon wafers, compound semiconductors, dielectrics, and thin-film fabrication.
 
-* [Spatial Audio and HRTF](/data/engineering-and-technology/computing/spatial-audio-and-hrtf/README.md) - Digital convolution filters, acoustic transducers, and real-time DSP pipelines.
+* [Mathematics](/data/formal-sciences/mathematics/README.md) - Complex analysis, differential equations, and linear algebra for signal transforms.
 
 ## Search Anchors
 
