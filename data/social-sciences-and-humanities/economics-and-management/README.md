@@ -4,13 +4,13 @@
 
 ## Child Nodes
 
-* 🔴 [Microeconomics](microeconomics/README.md) - Supply and demand, price formation, consumer choice, production theory, and market structures.
+* [Microeconomics](microeconomics/README.md) - Supply and demand, price formation, consumer choice, production theory, and market structures.
 
-* 🔴 [Macroeconomics](macroeconomics/README.md) - Gross domestic product, inflation, unemployment, business cycles, and fiscal and monetary policy.
+* [Macroeconomics](macroeconomics/README.md) - Gross domestic product, inflation, unemployment, business cycles, and fiscal and monetary policy.
 
-* 🔴 [Finance](finance/README.md) - Time value of money, risk and return, asset pricing, corporate finance, and capital markets.
+* [Finance](finance/README.md) - Time value of money, risk and return, asset pricing, corporate finance, and capital markets.
 
-* 🔴 [Management and Organizational Theory](management-and-organization/README.md) - Governance, operations management, supply chains, leadership, and competitive strategy.
+* [Management and Organizational Theory](management-and-organization/README.md) - Governance, operations management, supply chains, leadership, and competitive strategy.
 
 ## Core Concepts
 
