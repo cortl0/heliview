@@ -4,19 +4,23 @@
 
 ## Child Nodes
 
-* None
+* [Geology and Geophysics](geology-and-geophysics/README.md) - Plate tectonics, mineralogy, petrology, stratigraphy, seismology, and Earth's internal structure.
+
+* [Oceanography and Hydrology](oceanography-and-hydrology/README.md) - Ocean circulation, marine chemistry, water cycle, rivers, groundwater, and cryosphere.
+
+* [Meteorology and Climatology](meteorology-and-climatology/README.md) - Atmospheric physics, weather systems, climate zones, and long-term climate dynamics.
+
+* [Physical Geography and Cartography](physical-geography-and-cartography/README.md) - Geomorphology, soils, spatial coordinate systems, map projections, and geographic information systems.
+
+* [Astronomy and Astrophysics](astronomy-and-astrophysics/README.md) - Celestial mechanics, planetary science, stellar evolution, galaxies, and physical cosmology.
 
 ## Core Concepts
 
-* **Geology and Solid Earth:** Plate tectonics, minerals, rock cycle, volcanism, earthquakes, and geological time scale.
+* **Earth System Interactions:** Coupled physical, chemical, and biological processes connecting the lithosphere, hydrosphere, cryosphere, atmosphere, and biosphere.
 
-* **Meteorology and Climatology:** Atmospheric composition, weather systems, climate zones, and long-term climate dynamics.
+* **Deep Geological and Cosmic Time:** Reconstructing planetary and cosmic evolution across millions and billions of years through stratigraphic and astronomical records.
 
-* **Oceanography and Hydrology:** Marine currents, ocean basins, water cycle, glaciers, and freshwater systems.
-
-* **Physical Geography and Cartography:** Landforms, spatial coordinates, map projections, and human-environment geography.
-
-* **Astronomy and Astrophysics:** Solar system, stars, galaxies, cosmology, and observational methods of the universe.
+* **Multi-Scale Spatial Observation:** Integrating field measurements, remote sensing, and physical modeling from local watersheds to the observable universe.
 
 ## Connections
 
@@ -24,7 +28,7 @@
 
 * [Chemistry](/data/natural-sciences/chemistry/README.md) - Geochemistry, mineral composition, and atmospheric and stellar spectroscopy.
 
-* [Mathematics](/data/formal-sciences/mathematics/README.md) - Spherical geometry, coordinate systems, and orbital mechanics.
+* [Mathematics](/data/formal-sciences/mathematics/README.md) - Spherical geometry, coordinate systems, differential equations, and orbital mechanics.
 
 ## Search Anchors
 
