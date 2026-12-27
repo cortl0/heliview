@@ -4,13 +4,13 @@
 
 ## Child Nodes
 
-* 🔴 [Vector Spaces and Linear Maps](vector-spaces-and-linear-maps/README.md) - Subspaces, basis, dimension, rank-nullity theorem, and linear operators.
+* [Vector Spaces and Linear Maps](vector-spaces-and-linear-maps/README.md) - Subspaces, basis, dimension, rank-nullity theorem, and linear operators.
 
-* 🔴 [Matrix Theory and Decompositions](matrix-theory-and-decompositions/README.md) - Determinants, Gaussian elimination, LU, QR, Cholesky, and singular value decomposition (SVD).
+* [Matrix Theory and Decompositions](matrix-theory-and-decompositions/README.md) - Determinants, Gaussian elimination, LU, QR, Cholesky, and singular value decomposition (SVD).
 
-* 🔴 [Spectral Theory](spectral-theory/README.md) - Eigenvalues, eigenvectors, diagonalization, Jordan canonical form, and Hermitian operators.
+* [Spectral Theory](spectral-theory/README.md) - Eigenvalues, eigenvectors, diagonalization, Jordan canonical form, and Hermitian operators.
 
-* 🔴 [Multilinear Algebra and Tensors](multilinear-algebra-and-tensors/README.md) - Bilinear and quadratic forms, dual spaces, tensor products, and tensor contractions.
+* [Multilinear Algebra and Tensors](multilinear-algebra-and-tensors/README.md) - Bilinear and quadratic forms, dual spaces, tensor products, and tensor contractions.
 
 ## Core Concepts
 

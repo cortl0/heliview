@@ -4,13 +4,13 @@
 
 ## Child Nodes
 
-* 🔴 [Euclidean and Non-Euclidean Geometry](euclidean-and-non-euclidean-geometry/README.md) - Axiomatic geometry, trigonometry, projective geometry, hyperbolic and spherical spaces.
+* [Euclidean and Non-Euclidean Geometry](euclidean-and-non-euclidean-geometry/README.md) - Axiomatic geometry, trigonometry, projective geometry, hyperbolic and spherical spaces.
 
-* 🔴 [Differential Geometry](differential-geometry/README.md) - Curves, surfaces, curvature, Riemannian metrics, geodesics, and smooth manifolds.
+* [Differential Geometry](differential-geometry/README.md) - Curves, surfaces, curvature, Riemannian metrics, geodesics, and smooth manifolds.
 
-* 🔴 [General Topology](general-topology/README.md) - Open sets, continuity, compactness, connectedness, metric spaces, and homeomorphisms.
+* [General Topology](general-topology/README.md) - Open sets, continuity, compactness, connectedness, metric spaces, and homeomorphisms.
 
-* 🔴 [Algebraic and Geometric Topology](algebraic-topology/README.md) - Homotopy, homology, fundamental groups, knots, and topological invariants.
+* [Algebraic and Geometric Topology](algebraic-topology/README.md) - Homotopy, homology, fundamental groups, knots, and topological invariants.
 
 ## Core Concepts
 

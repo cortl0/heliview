@@ -4,13 +4,13 @@
 
 ## Child Nodes
 
-* 🔴 [Real and Complex Analysis](real-and-complex-analysis/README.md) - Limits, continuity, differentiation, Lebesgue integration, and holomorphic functions.
+* [Real and Complex Analysis](real-and-complex-analysis/README.md) - Limits, continuity, differentiation, Lebesgue integration, and holomorphic functions.
 
-* 🔴 [Multivariable and Vector Calculus](multivariable-and-vector-calculus/README.md) - Partial derivatives, gradients, divergence, curl, multiple integrals, and Stokes' theorem.
+* [Multivariable and Vector Calculus](multivariable-and-vector-calculus/README.md) - Partial derivatives, gradients, divergence, curl, multiple integrals, and Stokes' theorem.
 
-* 🔴 [Differential Equations](differential-equations/README.md) - Ordinary differential equations (ODEs), partial differential equations (PDEs), and dynamical systems.
+* [Differential Equations](differential-equations/README.md) - Ordinary differential equations (ODEs), partial differential equations (PDEs), and dynamical systems.
 
-* 🔴 [Functional Analysis and Harmonic Analysis](functional-analysis/README.md) - Hilbert and Banach spaces, linear operators, Fourier series, and integral transforms.
+* [Functional Analysis and Harmonic Analysis](functional-analysis/README.md) - Hilbert and Banach spaces, linear operators, Fourier series, and integral transforms.
 
 ## Core Concepts
 

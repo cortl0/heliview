@@ -4,13 +4,13 @@
 
 ## Child Nodes
 
-* 🔴 [Set Theory and Order Theory](set-theory-and-order/README.md) - Sets, functions, relations, cardinality, transfinite ordinals, posets, and lattices.
+* [Set Theory and Order Theory](set-theory-and-order/README.md) - Sets, functions, relations, cardinality, transfinite ordinals, posets, and lattices.
 
-* 🔴 [Combinatorics](combinatorics/README.md) - Enumerative counting, permutations, combinations, generating functions, and Ramsey theory.
+* [Combinatorics](combinatorics/README.md) - Enumerative counting, permutations, combinations, generating functions, and Ramsey theory.
 
-* 🔴 [Graph Theory](graph-theory/README.md) - Directed and undirected graphs, trees, planarity, coloring, matchings, and network flows.
+* [Graph Theory](graph-theory/README.md) - Directed and undirected graphs, trees, planarity, coloring, matchings, and network flows.
 
-* 🔴 [Finite Structures and Coding](finite-structures/README.md) - Boolean functions, finite state spaces, block designs, and discrete error-correcting structures.
+* [Finite Structures and Coding](finite-structures/README.md) - Boolean functions, finite state spaces, block designs, and discrete error-correcting structures.
 
 ## Core Concepts
 
