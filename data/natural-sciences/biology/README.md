@@ -4,15 +4,15 @@
 
 ## Child Nodes
 
-* 🔴 [Cell Biology and Biochemistry](cell-biology-and-biochemistry/README.md) - Prokaryotic and eukaryotic cells, organelles, cellular respiration, and metabolic pathways.
+* [Cell Biology](cell-biology/README.md) - Prokaryotic and eukaryotic cells, organelles, membranes, cellular respiration, and cell division.
 
-* 🔴 [Genetics and Molecular Biology](genetics-and-molecular-biology/README.md) - DNA and RNA structure, gene expression, heredity, and molecular regulation.
+* [Genetics and Molecular Biology](genetics-and-molecular-biology/README.md) - DNA and RNA structure, gene expression, heredity, mutations, and molecular regulation.
 
-* 🔴 [Evolution and Taxonomy](evolution-and-taxonomy/README.md) - Natural selection, speciation, phylogenetic trees, and classification of living organisms.
+* [Evolution and Taxonomy](evolution-and-taxonomy/README.md) - Natural selection, speciation, phylogenetic trees, and classification of living organisms.
 
-* 🔴 [Anatomy and Physiology](anatomy-and-physiology/README.md) - Structural organization and homeostatic systems of plants, animals, and humans.
+* [Anatomy and Physiology](anatomy-and-physiology/README.md) - Structural organization and homeostatic systems of plants, animals, and humans.
 
-* 🔴 [Ecology](ecology/README.md) - Food webs, biogeochemical cycles, population dynamics, biodiversity, and ecosystems.
+* [Ecology](ecology/README.md) - Food webs, biogeochemical cycles, population dynamics, biodiversity, and ecosystems.
 
 ## Core Concepts
 
