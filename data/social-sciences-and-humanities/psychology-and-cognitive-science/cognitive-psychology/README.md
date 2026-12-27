@@ -4,13 +4,13 @@
 
 ## Child Nodes
 
-* 🔴 [Sensation and Perception](sensation-and-perception/README.md) - Sensory transduction, visual and auditory perception, psychophysics, and spatial localization.
+* [Sensation and Perception](sensation-and-perception/README.md) - Sensory transduction, visual and auditory perception, psychophysics, and spatial localization.
 
-* 🔴 [Attention and Working Memory](attention-and-working-memory/README.md) - Selective attention, cognitive load, executive control, and short-term information maintenance.
+* [Attention and Working Memory](attention-and-working-memory/README.md) - Selective attention, cognitive load, executive control, and short-term information maintenance.
 
-* 🔴 [Long-Term Memory and Learning](long-term-memory-and-learning/README.md) - Episodic, semantic, and procedural memory, encoding, retrieval, and skill acquisition.
+* [Long-Term Memory and Learning](long-term-memory-and-learning/README.md) - Episodic, semantic, and procedural memory, encoding, retrieval, and skill acquisition.
 
-* 🔴 [Reasoning, Judgment, and Decision-Making](reasoning-and-decision-making/README.md) - Heuristics, cognitive biases, problem solving, mental models, and choice under uncertainty.
+* [Reasoning, Judgment, and Decision-Making](reasoning-and-decision-making/README.md) - Heuristics, cognitive biases, problem solving, mental models, and choice under uncertainty.
 
 ## Core Concepts
 

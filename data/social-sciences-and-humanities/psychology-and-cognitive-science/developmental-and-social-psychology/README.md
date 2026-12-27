@@ -4,13 +4,13 @@
 
 ## Child Nodes
 
-* 🔴 [Lifespan Cognitive and Emotional Development](lifespan-development/README.md) - Attachment, language acquisition, moral reasoning, and cognitive stages from infancy to aging.
+* [Lifespan Cognitive and Emotional Development](lifespan-development/README.md) - Attachment, language acquisition, moral reasoning, and cognitive stages from infancy to aging.
 
-* 🔴 [Personality and Individual Differences](personality-and-individual-differences/README.md) - Trait models, temperament, intelligence, motivation, and psychometric assessment.
+* [Personality and Individual Differences](personality-and-individual-differences/README.md) - Trait models, temperament, intelligence, motivation, and psychometric assessment.
 
-* 🔴 [Social Cognition and Interpersonal Behavior](social-cognition/README.md) - Attribution theory, attitudes, persuasion, empathy, and social perception.
+* [Social Cognition and Interpersonal Behavior](social-cognition/README.md) - Attribution theory, attitudes, persuasion, empathy, and social perception.
 
-* 🔴 [Group Dynamics and Cultural Psychology](group-dynamics/README.md) - Conformity, social norms, leadership, intergroup relations, and cross-cultural psychology.
+* [Group Dynamics and Cultural Psychology](group-dynamics/README.md) - Conformity, social norms, leadership, intergroup relations, and cross-cultural psychology.
 
 ## Core Concepts
 

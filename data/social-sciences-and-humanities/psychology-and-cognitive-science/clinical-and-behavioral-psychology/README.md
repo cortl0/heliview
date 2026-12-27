@@ -4,13 +4,13 @@
 
 ## Child Nodes
 
-* 🔴 [Behavioral Learning and Conditioning](behavioral-learning/README.md) - Classical and operant conditioning, reinforcement schedules, habituation, and behavior analysis.
+* [Behavioral Learning and Conditioning](behavioral-learning/README.md) - Classical and operant conditioning, reinforcement schedules, habituation, and behavior analysis.
 
-* 🔴 [Psychopathology and Clinical Assessment](psychopathology/README.md) - Etiology, symptom classification, diagnostic interviewing, and psychological evaluation.
+* [Psychopathology and Clinical Assessment](psychopathology/README.md) - Etiology, symptom classification, diagnostic interviewing, and psychological evaluation.
 
-* 🔴 [Evidence-Based Psychotherapies](evidence-based-psychotherapies/README.md) - Cognitive-behavioral therapy (CBT), exposure therapy, acceptance-based, and systemic interventions.
+* [Evidence-Based Psychotherapies](evidence-based-psychotherapies/README.md) - Cognitive-behavioral therapy (CBT), exposure therapy, acceptance-based, and systemic interventions.
 
-* 🔴 [Health and Stress Psychology](health-and-stress-psychology/README.md) - Stress response, coping mechanisms, psychosomatic interactions, and behavioral medicine.
+* [Health and Stress Psychology](health-and-stress-psychology/README.md) - Stress response, coping mechanisms, psychosomatic interactions, and behavioral medicine.
 
 ## Core Concepts
 

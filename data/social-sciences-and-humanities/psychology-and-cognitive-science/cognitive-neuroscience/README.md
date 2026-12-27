@@ -4,13 +4,13 @@
 
 ## Child Nodes
 
-* 🔴 [Functional Neuroanatomy and Brain Networks](functional-neuroanatomy/README.md) - Cortical lobes, subcortical structures, connectomics, and large-scale neural networks.
+* [Functional Neuroanatomy and Brain Networks](functional-neuroanatomy/README.md) - Cortical lobes, subcortical structures, connectomics, and large-scale neural networks.
 
-* 🔴 [Neural Mechanisms of Perception and Motor Control](neural-perception-and-motor/README.md) - Sensory pathways, visual and auditory cortices, sensorimotor integration, and motor planning.
+* [Neural Mechanisms of Perception and Motor Control](neural-perception-and-motor/README.md) - Sensory pathways, visual and auditory cortices, sensorimotor integration, and motor planning.
 
-* 🔴 [Neuroplasticity, Memory, and Executive Function](neuroplasticity-and-executive-function/README.md) - Synaptic plasticity, hippocampal consolidation, prefrontal control, and neuromodulation.
+* [Neuroplasticity, Memory, and Executive Function](neuroplasticity-and-executive-function/README.md) - Synaptic plasticity, hippocampal consolidation, prefrontal control, and neuromodulation.
 
-* 🔴 [Neuroimaging and Electrophysiology Methods](neuroimaging-methods/README.md) - fMRI, EEG, MEG, single-unit recording, and transcranial brain stimulation.
+* [Neuroimaging and Electrophysiology Methods](neuroimaging-methods/README.md) - fMRI, EEG, MEG, single-unit recording, and transcranial brain stimulation.
 
 ## Core Concepts
 
