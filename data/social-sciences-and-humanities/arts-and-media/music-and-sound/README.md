@@ -22,7 +22,7 @@
 
 * [Sensation and Perception](/data/social-sciences-and-humanities/psychology-and-cognitive-science/cognitive-psychology/sensation-and-perception/README.md) - Psychoacoustics, pitch perception, auditory masking, and binaural spatial hearing.
 
-* [Spatial Audio and HRTF](/data/engineering-and-technology/computing/spatial-audio-and-hrtf/README.md) - Binaural 3D sound synthesis, head-related impulse responses, and immersive audio rendering.
+* [Spatial Audio and HRTF](/data/engineering-and-technology/computing/interactive-systems-and-simulation/spatial-audio-and-hrtf/README.md) - Binaural 3D sound synthesis, head-related impulse responses, and immersive audio rendering.
 
 * [Signal Processing and Control Systems](/data/engineering-and-technology/electrical-and-electronic/signal-processing-and-control-systems/README.md) - Digital audio sampling, Fourier spectral analysis, and audio effects filtering.
 

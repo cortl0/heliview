@@ -1,6 +1,6 @@
 # Spatial Audio and HRTF
 
-↑ [Computing](../README.md)
+↑ [Interactive Systems and Simulation](../README.md)
 
 ## Child Nodes
 
@@ -22,7 +22,7 @@
 
 * [Mathematics](/data/formal-sciences/mathematics/README.md) - Fast Fourier Transform (FFT), discrete convolution, and spherical harmonics.
 
-* [Cognitive Psychology](/data/social-sciences-and-humanities/psychology-and-cognitive-science/cognitive-psychology/README.md) - Psychoacoustics, auditory localization, and spatial perception.
+* [Sensation and Perception](/data/social-sciences-and-humanities/psychology-and-cognitive-science/cognitive-psychology/sensation-and-perception/README.md) - Psychoacoustics, auditory localization, and spatial perception.
 
 ## Search Anchors
 

@@ -16,7 +16,7 @@
 
 ## Connections
 
-* [Game Development](/data/engineering-and-technology/computing/game-development/README.md) - Technical engineering, engines, and real-time software architecture.
+* [Real-Time Simulation and XR](/data/engineering-and-technology/computing/interactive-systems-and-simulation/real-time-simulation-and-xr/README.md) - Real-time simulation engines, physics solvers, and interactive runtime architectures.
 
 * [Cognitive Psychology](/data/social-sciences-and-humanities/psychology-and-cognitive-science/cognitive-psychology/README.md) - Perception, attention, cognitive load, and player motivation.
 

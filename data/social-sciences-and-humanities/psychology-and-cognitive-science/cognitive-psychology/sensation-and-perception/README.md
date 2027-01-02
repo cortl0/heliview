@@ -22,7 +22,7 @@
 
 * [Electromagnetism and Optics](/data/natural-sciences/physics/electromagnetism-and-optics/README.md) - Light wavelengths, optics of vision, and physical wave properties of sound.
 
-* [Spatial Audio and HRTF](/data/engineering-and-technology/computing/spatial-audio-and-hrtf/README.md) - Psychoacoustic localization cues and binaural 3D auditory rendering.
+* [Spatial Audio and HRTF](/data/engineering-and-technology/computing/interactive-systems-and-simulation/spatial-audio-and-hrtf/README.md) - Psychoacoustic localization cues and binaural 3D auditory rendering.
 
 ## Search Anchors
 

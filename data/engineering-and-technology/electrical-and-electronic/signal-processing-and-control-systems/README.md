@@ -22,7 +22,7 @@
 
 * [Control Theory and Cybernetics](/data/formal-sciences/systems-theory/control-theory/README.md) - Mathematical feedback stability, PID tuning, and state-space observers.
 
-* [Spatial Audio and HRTF](/data/engineering-and-technology/computing/spatial-audio-and-hrtf/README.md) - Real-time FFT convolution filters and binaural audio signal pipelines.
+* [Spatial Audio and HRTF](/data/engineering-and-technology/computing/interactive-systems-and-simulation/spatial-audio-and-hrtf/README.md) - Real-time FFT convolution filters and binaural audio signal pipelines.
 
 ## Search Anchors
 

@@ -12,9 +12,7 @@
 
 * [Programming Languages](programming-languages/README.md) - Formal notations, type systems, and paradigms for expressing computation.
 
-* [Game Development](game-development/README.md) - Real-time simulation engines, rendering pipelines, physics, and interactive software architecture.
-
-* [Spatial Audio and HRTF](spatial-audio-and-hrtf/README.md) - Binaural sound synthesis, head-related transfer functions, and 3D acoustic rendering.
+* [Interactive Systems and Simulation](interactive-systems-and-simulation/README.md) - Real-time rendering, spatial audio, human-computer interfaces, and virtual simulation environments.
 
 ## Core Concepts
 
